@@ -27,8 +27,8 @@
   --tall: calc(100svh - 312px);
   --padb: 72px;
 }
-@media (max-width: 1023px) { :root { --gut: 48px; } }
-@media (max-width: 639px) { :root { --gut: 24px; --nav: 56px; --padt: 80px; --padb: 40px; } }
+@media (max-width: 63.99em) { :root { --gut: 48px; } }
+@media (max-width: 39.99em) { :root { --gut: 24px; --nav: 56px; --padt: 80px; --padb: 40px; } }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 0; scrollbar-color: var(--near) transparent; }
@@ -81,10 +81,13 @@ p { text-wrap: pretty; max-width: 62ch; }
 /* ---- Header ---- */
 .nav { position: fixed; inset: 0 0 auto; z-index: 10; height: var(--nav); padding: 0 var(--gut); background: #fff; border-bottom: 1px solid var(--rule); }
 .nav__bar { display: flex; align-items: center; gap: 1rem; height: 100%; position: relative; }
-.nav__logo { display: inline-flex; align-items: center; gap: .6rem; color: inherit; text-decoration: none; font: 500 1.25rem/1 var(--text); letter-spacing: -.01em; }
-.nav__logo svg { width: 38px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linejoin: round; }
+/* The menu button never gives way: it cannot shrink, and everything beside it can. */
+.nav__logo { min-width: 0; overflow-x: clip; white-space: nowrap; display: inline-flex; align-items: center; gap: .6rem; color: inherit; text-decoration: none; font: 500 1.25rem/1 var(--text); letter-spacing: -.01em; }
+.nav__logo svg { flex: none; width: 38px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linejoin: round; }
 .nav__logo .b { stroke: var(--near); }
 .nav__links { display: flex; gap: 1.75rem; margin: 0 1.5rem 0 auto; font-size: .97rem; font-weight: 500; }
+.nav .btn { min-width: 0; overflow-x: clip; }
+.nav__links .nav__cta { display: none; }
 .nav__toggle { display: none; flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--ink); border-radius: 2px; background: none; color: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .nav__toggle svg { width: 18px; margin: auto; display: block; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 .nav__toggle path { transition: transform 200ms var(--ease-out); transform-origin: 9px 9px; }
@@ -94,6 +97,8 @@ p { text-wrap: pretty; max-width: 62ch; }
 .skip:not(:focus-visible) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
 
 /* ---- Screens ---- */
+/* Nothing in the page can widen it. A page wider than the phone would carry the fixed header off the edge. */
+main { overflow-x: clip; overflow-wrap: break-word; }
 main > section { min-height: 100svh; }
 main > section:not(.hero) { padding: var(--padt) var(--gut) var(--padb); }
 .surface { background: var(--far); }
@@ -152,7 +157,7 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
 .window .n { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .9rem; }
 .window th.n { font: inherit; font-size: .875rem; }
 
-#log .window { padding: .5rem .75rem; }
+#log .window { padding: .5rem .75rem; overflow-x: auto; }
 
 /* ---- The report ---- */
 .window--page { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: clamp(400px, var(--tall), 640px); }
@@ -165,7 +170,7 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
 .starts dt { font: 500 1.125rem/1.45 var(--text); }
 
 /* ---- Detector errors ---- */
-.plot { display: grid; gap: 2px; }
+.plot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
 .row { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; align-items: center; height: clamp(46px, calc((var(--tall) - 52px) / 7), 80px); }
 .row > span { font-weight: 500; }
 .track { position: relative; height: 100%; margin-right: 3.4rem; }
@@ -186,7 +191,7 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
 .status th { padding-right: 1.5rem; }
 .status td { width: 50%; }
 /* The same bands as the line in the hero: shaded where the record reaches, white where it does not. */
-.shore { display: grid; grid-template-rows: 1.25fr 1fr; min-height: clamp(360px, var(--tall), 640px); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.shore { display: grid; grid-template: 1.25fr 1fr / minmax(0, 1fr); min-height: clamp(360px, var(--tall), 640px); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
 .shore > div { padding: 1.75rem 2rem 2rem; }
 .shore > :first-child { background: linear-gradient(var(--near) 0 0) 0 100% / 100% 9% no-repeat, linear-gradient(var(--mid) 0 0) 0 100% / 100% 24% no-repeat, var(--far); border-bottom: 3px solid var(--ink); }
 .shore h3 { font: 500 1.375rem/1.3 var(--text); margin-bottom: .9rem; }
@@ -207,7 +212,7 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
 .legal { margin-top: 2.5rem; font-size: .875rem; color: var(--soft); }
 .legal ul { display: flex; flex-wrap: wrap; gap: .25rem 2rem; }
 
-@media (max-width: 1023px) {
+@media (max-width: 63.99em) {
   .split { grid-template-columns: minmax(0, 1fr); }
   .split > .stack:first-child { padding-right: 0; }
   .hero .split { row-gap: 1rem; }
@@ -223,6 +228,7 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
   .nav__toggle { display: block; }
   .nav .btn { margin-left: auto; }
   .nav__links {
+    overflow-y: auto; overscroll-behavior: contain;
     position: fixed; inset: var(--nav) 0 0; margin: 0; padding: 1rem var(--gut); display: grid; align-content: start; gap: 0;
     background: #fff; font-size: 1.25rem; visibility: hidden; opacity: 0; transform: translateY(-6px);
     transition: opacity 120ms ease, transform 120ms var(--ease-out), visibility 0s 120ms;
@@ -230,17 +236,21 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
   .nav__links a { padding: 0; line-height: 56px; border-bottom: 1px solid var(--rule); }
   .nav__links.is-open { visibility: visible; opacity: 1; transform: none; transition: opacity 200ms ease, transform 200ms var(--ease-out), visibility 0s; }
 }
-@media (max-width: 639px) {
+/* A phone header holds the name and the menu. The action is in the menu and under the headline. */
+@media (max-width: 47.99em) {
+  .nav .btn { display: none; }
+  .nav__toggle { margin-left: auto; }
+  .nav__links .nav__cta { display: block; }
+}
+@media (max-width: 39.99em) {
   .hero { padding: calc(var(--nav) + 20px) var(--gut) 24px; }
   .hero-text { grid-template-rows: auto minmax(96px, 1fr) auto; min-height: calc(100svh - var(--nav) - 44px); }
   .hero .split { row-gap: .75rem; }
   .hero .lead { line-height: 1.42; }
   .hero .btn-row { margin-top: 1rem; }
-  .hero .btn { flex: 1; padding: 0 .75rem; }
+  .hero .btn { flex: 1 1 auto; }
   .hero__desk { padding-top: 1rem; }
   textarea { height: 92px; }
-  .nav .btn { padding: 0 .75rem; font-size: .9375rem; }
-  .nav__bar { gap: .6rem; }
   .nav__logo { gap: .45rem; font-size: 1.125rem; }
   .nav__logo svg { width: 26px; }
   .reading { gap: .25rem; }
@@ -248,9 +258,13 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
   .split { row-gap: 1.5rem; }
   .stack { gap: 1.25rem; }
   .stack .btn-row { width: 100%; }
-  .stack .btn { flex: 1 1 auto; padding: 0 .75rem; }
+  main .btn { min-width: 0; max-width: 100%; padding: .4rem .75rem; line-height: 1.2; white-space: normal; text-align: center; }
+  .stack .btn { flex: 1 1 auto; }
   .window tbody tr:nth-last-child(n+9) { display: none; }
-  .window th, .window td { height: 34px; padding-inline: .5rem; font-size: .9375rem; }
+  #log .window { padding-inline: .5rem; }
+  .window th, .window td { height: 34px; padding: .2rem .4rem; font-size: .9375rem; line-height: 1.15; white-space: normal; }
+  .window :is(th, td):is(:first-child, :last-child) { width: 1%; }
+  .window td:nth-child(3) { padding-left: 1.45rem; text-indent: -1.05rem; }
   .window td i { margin-right: .4rem; }
   .window--page { height: 348px; }
   .window--page > p { padding: .6rem; }
@@ -273,10 +287,26 @@ textarea:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--mid); }
   .facts div { padding: .4rem 0; }
   .legal { margin-top: 1.25rem; row-gap: .5rem; font-size: .8125rem; line-height: 1.45; }
 }
-@media (min-width: 1024px) and (min-height: 801px) { .shore ul { grid-template-columns: 1fr; } }
+@media (max-width: 22em) { main .btn { padding-inline: .5rem; font-size: .9375rem; } }
+/* Too narrow for three columns: the check goes under what happened. */
+@media (max-width: 17.5em) {
+  .starts div, .row, .shore ul { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .row { height: auto; }
+  .track { height: 2.4rem; }
+  .status :is(th, td) { display: block; width: auto; padding-right: 0; }
+  .status td, .status tr:last-child th { border-block: 0; }
+  .status td { padding-top: 0; }
+  .status tr:last-child th { border-top: 1px solid var(--rule); }
+  .window thead { display: none; }
+  .window tbody tr { display: grid; grid-template-columns: 2.8em minmax(0, 1fr); padding-block: .45rem; }
+  .window tbody tr:not(:last-child) { box-shadow: inset 0 -1px var(--far); }
+  .window tbody tr td, .window tbody tr:not(:last-child) td { height: auto; padding-block: .15rem; box-shadow: none; }
+  .window td:last-child { grid-column: 2; }
+}
+@media (min-width: 64em) and (min-height: 801px) { .shore ul { grid-template-columns: 1fr; } }
 /* The log drops its extra columns wherever its half of the page is narrow. */
-@media (max-width: 1279px) and (min-width: 1024px), (max-width: 639px) { .wide { display: none; } }
-@media (max-width: 639px), (max-height: 640px) { .hero { height: auto; min-height: 100svh; } }
+@media (max-width: 79.99em) and (min-width: 64em), (max-width: 39.99em) { .wide { display: none; } }
+@media (max-width: 39.99em), (max-height: 640px) { .hero { height: auto; min-height: 100svh; } }
 @media (prefers-reduced-motion: reduce) {
   .chart svg { animation: none; }
   .btn, .btn:active, .btn:hover, .nav__links, .nav__toggle path { transform: none !important; }

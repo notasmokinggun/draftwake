@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { build } from 'esbuild';
@@ -35,7 +36,11 @@ await build({
   define: { FPR: JSON.stringify(fpr), MEASURED: JSON.stringify(recorded.accessed) },
   logLevel: 'warning',
 });
-for (const f of ['index.html', 'icon.svg']) cpSync(join(root, 'site', f), join(out, f));
+cpSync(join(root, 'site', 'icon.svg'), join(out, 'icon.svg'));
+// The page names its files by content, so a browser never pairs a new page with old styles.
+const stamp = (f: string) => `${f}?v=${createHash('sha256').update(readFileSync(join(out, f))).digest('hex').slice(0, 10)}`;
+const page = readFileSync(join(root, 'site', 'index.html'), 'utf8').replace(/"(site\.(?:css|js))"/g, (_, f: string) => `"${stamp(f)}"`);
+writeFileSync(join(out, 'index.html'), page);
 const font = (pkg: string, file: string, as: string) =>
   cpSync(join(root, 'node_modules', '@fontsource-variable', pkg, 'files', file), join(out, as));
 font('literata', 'literata-latin-wght-normal.woff2', 'literata.woff2');

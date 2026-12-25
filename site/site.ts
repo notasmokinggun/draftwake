@@ -124,6 +124,7 @@ function draw(): void {
   let prev = s.growth[0];
   let run = { d: '', c: '' };
   const jumps: { x: number; top: number; added: number }[] = [];
+  const breaks: number[] = [];
   const flush = () => {
     if (run.d) parts.push(el('path', { d: run.d, class: `t ${run.c}` }));
   };
@@ -131,7 +132,8 @@ function draw(): void {
     if (!prev) break;
     const [x0, y0, x1, y1] = [x(prev.active_ms), y(prev.length), x(g.active_ms), y(g.length)];
     if (g.source === null && g.session !== prev.session) {
-      marks.push(el('line', { x1, x2: x1, y1: 4, y2: H, class: 'gapline' }), el('text', { x: x1 - 8, y: 18, 'text-anchor': 'end' }, 'a break'));
+      marks.push(el('line', { x1, x2: x1, y1: 4, y2: H, class: 'gapline' }));
+      breaks.push(x1);
     }
     const c = g.source === 'pasted' ? 'p' : g.source === 'imported' ? 'i' : g.source === 'rewritten' ? 'r' : '';
     if (c === '') {
@@ -153,22 +155,32 @@ function draw(): void {
   }
   flush();
   const end = line[line.length - 1] as [number, number];
+  // A label is drawn only where it fits: inside the chart and clear of the labels before it.
+  const taken: [from: number, to: number, y: number][] = [];
+  const label = (text: string, from: number, y: number, cls = '') => {
+    const to = from + text.length * 6.9;
+    if (from < 0 || to > W + 6 || taken.some(([a, b, at]) => from < b + 6 && to > a - 6 && Math.abs(at - y) < 18)) return;
+    taken.push([from, to, y]);
+    marks.push(el('text', { x: from, y, class: cls }, text));
+  };
+  label(num(s.final_chars), end[0] + 8, end[1] + 5);
   for (const j of jumps) {
-    const text = `pasted, ${chars(j.added)}`;
+    let text = `pasted, ${chars(j.added)}`;
+    if (j.x < text.length * 6.9 + 12 && W < 480) text = `pasted, ${num(j.added)}`;
     const wide = text.length * 6.9;
     // To the left of the jump, above whatever the line does there. Too close to the edge, go right.
     const left = j.x - wide - 12 > 0;
     const [from, to] = left ? [j.x - wide - 12, j.x] : [j.x, j.x + wide];
     const roof = Math.min(...line.filter(([a]) => a >= from && a <= to).map(([, b]) => b), left ? j.top + 26 : j.top);
-    marks.push(el('text', { x: left ? j.x - 12 : j.x + 2, y: Math.max(14, roof - 10), class: 'p', 'text-anchor': left ? 'end' : 'start' }, text));
+    label(text, left ? from : Math.min(j.x + 2, W - wide), Math.max(14, roof - 10), 'p');
   }
+  for (const at of breaks) label('a break', at - 56, 18);
   const band = (from: number, to: number, cls: string) => {
     const top = line.map(([a, b]) => `${a} ${b + from}`);
     const low = [...line].reverse().map(([a, b]) => `${a} ${b + to}`);
     return el('path', { d: `M${[...top, ...low].join('L')}Z`, class: cls });
   };
   const depth = H * 0.5;
-  marks.push(el('text', { x: end[0] + 8, y: end[1] + 5 }, num(s.final_chars)));
   svg.replaceChildren(band(0, depth * 0.24, 'w1'), band(depth * 0.24, depth * 0.56, 'w2'), band(depth * 0.56, depth, 'w3'), ...parts, ...marks);
 }
 
@@ -450,7 +462,7 @@ addEventListener('keydown', (e) => {
     toggle.focus();
   }
 });
-matchMedia('(min-width: 1024px)').addEventListener('change', () => setMenu(false));
+matchMedia('(min-width: 64em)').addEventListener('change', () => setMenu(false));
 
 new ResizeObserver(() => draw()).observe(svg);
 show();

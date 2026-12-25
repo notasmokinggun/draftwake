@@ -2,7 +2,7 @@ name: site
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/build-site.ts', 'packages/core/src/record/**', 'packages/eval/baseline.json', '.github/workflows/site.yml']
+    paths: ['site/**', 'vitest.config.ts', 'scripts/build-site.ts', 'packages/core/src/record/**', 'packages/eval/baseline.json', '.github/workflows/site.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,6 +25,11 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright-core install --with-deps chromium webkit
+      # Every phone width, in Chrome's engine and Safari's. A cut-off header stops the publish.
+      - run: pnpm exec vitest run site
+        env:
+          SITE_WEBKIT: '1'
       - run: pnpm build:site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
