@@ -16,9 +16,12 @@
     "test:ext": "pnpm build && vitest run apps/ext",
     "eval": "node apps/cli/bin/draftwake.mjs eval",
     "eval:gate": "node apps/cli/bin/draftwake.mjs eval --gate",
-    "ci": "pnpm typecheck && pnpm test && pnpm eval:gate"
+    "ci": "pnpm typecheck && pnpm test && pnpm eval:gate",
+    "build:site": "node scripts/build-site.ts"
   },
   "devDependencies": {
+    "@fontsource-variable/literata": "^6.0.0",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.0",
     "@types/chrome": "^0.1.0",
     "@types/node": "^22.0.0",
     "esbuild": "^0.28.2",

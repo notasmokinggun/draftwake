@@ -8,6 +8,12 @@ importers:
 
   .:
     devDependencies:
+      '@fontsource-variable/literata':
+        specifier: ^6.0.0
+        version: 6.0.0
+      '@fontsource-variable/schibsted-grotesk':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@types/chrome':
         specifier: ^0.1.0
         version: 0.1.43
@@ -285,6 +291,12 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
+
+  '@fontsource-variable/literata@6.0.0':
+    resolution: {integrity: sha512-GZLyM7sfIe+nwH+hKUim6o6TrlaDVdOoXqdJLbMOYLi6aLzV6SvFVOkQMytdIui5lWvKa4OLf80+NEwdkGkdZw==}
+
+  '@fontsource-variable/schibsted-grotesk@6.0.0':
+    resolution: {integrity: sha512-T95wOvhqQ7mWtPRVwMGatXC+76OEEqo3iYUDdftXa/GTsUo85ybDHL5MtzfmKxnEyFtU076nkB+ZKFWp53zYUw==}
 
   '@jridgewell/resolve-uri@3.1.3':
     resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
@@ -1040,6 +1052,10 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@fontsource-variable/literata@6.0.0': {}
+
+  '@fontsource-variable/schibsted-grotesk@6.0.0': {}
 
   '@jridgewell/resolve-uri@3.1.3': {}
 

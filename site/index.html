@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Draftwake: a record of how your draft was written</title>
+<meta name="description" content="Draftwake logs typing, pastes and times while you write, on your own computer, and exports a record anyone can check.">
+<meta property="og:title" content="Draftwake">
+<meta property="og:description" content="Keep the trail your draft leaves. A checkable record of how a document was written.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#top"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 20h9l5-6h6V5h7l9-3"/><path class="b" d="M2 23.500h11l5-6h7V9h5l8-3"/></svg>Draftwake</a>
+  <nav aria-label="Page">
+    <a href="#report">The report</a>
+    <a href="#detectors">Detector errors</a>
+    <a href="#limits">Limits</a>
+    <a href="https://github.com/notasmokinggun/draftwake">Code on GitHub</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap lede">
+    <h1>Keep the trail your draft leaves</h1>
+    <p>Draftwake logs typing, pastes and times while you write. If someone questions your work, you hand over the record. This one is live: write in the box and watch it.</p>
+  </div>
+
+  <div class="chart">
+    <svg id="wake" role="img" aria-labelledby="wake-text" preserveAspectRatio="none"></svg>
+  </div>
+
+  <div class="wrap desk">
+    <div class="sheet">
+      <label for="draft">Write or paste something</label>
+      <textarea id="draft" rows="5" spellcheck="true" placeholder="A few sentences is enough. Then paste a line from somewhere else."></textarea>
+      <p class="quiet">Nothing you write here leaves this page.</p>
+    </div>
+    <div class="reading" aria-live="polite">
+      <p id="origin" class="origin"></p>
+      <p id="wake-text"></p>
+      <p id="verdict" class="verdict"></p>
+      <div class="buttons">
+        <button id="save" type="button" class="main" disabled>Download this record</button>
+        <button id="tamper" type="button" disabled>Tamper with one entry</button>
+        <button id="clear" type="button" disabled>Start over</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="report" class="wrap split">
+  <div>
+    <h2>The report opens with where the text started</h2>
+    <p>It is one HTML file. It opens anywhere, makes no network calls and carries the full log inside, so the reader can check that nothing was altered after it was logged.</p>
+    <p>Each entry is locked to the one before it. Change a character anywhere in the history and the check stops at that entry. Edit the visible page and leave the log alone, and the check catches that too.</p>
+  </div>
+  <dl class="starts">
+    <div><dt>Typed</dt><dd>The opening was entered at the keyboard while the record was running.</dd></div>
+    <div><dt>Pasted</dt><dd>The opening was pasted in. The record shows what happened to it afterwards, and cannot say who or what wrote it.</dd></div>
+    <div><dt>Imported</dt><dd>The opening existed before the record began. Only later changes are covered.</dd></div>
+  </dl>
+</section>
+
+<section id="detectors" class="band">
+  <div class="wrap">
+    <h2 id="fpr-title"></h2>
+    <p class="measure" id="fpr-text"></p>
+    <figure>
+      <div id="fpr"></div>
+      <figcaption id="fpr-note"></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="limits" class="wrap split">
+  <div>
+    <h2>What the record cannot prove</h2>
+    <p>Every exported report says this too, in full. A reader is free to weigh the record as they like.</p>
+  </div>
+  <ul class="limits">
+    <li>Who wrote the words. It records a process.</li>
+    <li>Whether typed text was composed or copied by hand from another screen.</li>
+    <li>Where pasted text came from.</li>
+    <li>Who was at the keyboard.</li>
+    <li>That the record itself is true. You control the computer and its clock, and nobody outside witnesses it.</li>
+  </ul>
+</section>
+
+<section class="wrap split">
+  <div>
+    <h2>What works today</h2>
+    <p>This is an early release. The table says what has been tested and against what.</p>
+  </div>
+  <table>
+    <tr><th scope="row">Record, check and export</th><td>Works</td></tr>
+    <tr><th scope="row">Writing in the local app</th><td>Works</td></tr>
+    <tr><th scope="row">Phrase notes and voice match</th><td>Works</td></tr>
+    <tr><th scope="row">Recording in Google Docs and Word</th><td class="not">Built. Tested on copies of those pages, not yet on the real ones</td></tr>
+    <tr><th scope="row">Rewrites from local models</th><td class="not">Built. Not yet tested with a real model</td></tr>
+    <tr><th scope="row">Live detector scores</th><td class="not">Built. Needs your own API key, and is untested with one</td></tr>
+  </table>
+</section>
+
+<section id="install" class="install">
+  <div class="wrap split">
+    <div>
+      <h2>Run it on your computer</h2>
+      <p>You need Node 22.18 or newer and pnpm 10. Your drafts stay in a folder in your home directory.</p>
+      <p><a href="https://github.com/notasmokinggun/draftwake#readme">Read the manual</a></p>
+    </div>
+    <div class="cmd">
+<pre id="cmd">git clone https://github.com/notasmokinggun/draftwake
+cd draftwake
+pnpm install
+pnpm build
+pnpm web</pre>
+      <button id="copy" type="button">Copy commands</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Draftwake does not lower the chance of a detector flag and does not guarantee human authorship. You remain responsible for your institution’s disclosure rules.</p>
+</footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

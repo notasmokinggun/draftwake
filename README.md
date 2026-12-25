@@ -5,6 +5,8 @@ phrasing. Everything runs on the writer's computer.
 
 The chain records process, not authorship.
 
+Try the recorder in the browser: https://notasmokinggun.github.io/draftwake/
+
 ## Position
 
 Draftwake does not lower the chance of a detector flag and does not guarantee human authorship.
@@ -32,6 +34,7 @@ pnpm test
 | `pnpm draftwake samples add old-essay.docx` | Adds your own writing for voice matching |
 | `pnpm draftwake credits add 10` | Adds credits |
 | `pnpm run ci` | Typecheck, tests and gate |
+| `pnpm build:site` | Builds the website into `site/dist`. Pushes to `main` publish it |
 
 Extension: run `pnpm build`, open `chrome://extensions`, switch on developer mode, choose "Load unpacked"
 and pick `apps/ext/dist`. Paste the pairing code from the app's "Google Docs and Word" page.
