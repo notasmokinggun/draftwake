@@ -10,7 +10,7 @@ export interface ReportOptions {
 }
 
 /** Raise this whenever the page template changes. Pages from another version are not compared. */
-export const PAGE_FORMAT = '2';
+export const PAGE_FORMAT = '3';
 
 const esc = (s: string) =>
   s
@@ -260,7 +260,7 @@ ${gaps}</table></div>`
 <p>You are not obliged to accept this record. A short conversation with the writer about how a passage was developed will often tell you more.</p>
 
 <h2>Check it yourself</h2>
-<p>The full log is stored inside this file. Draftwake’s website has a checker that reads it in your browser without uploading it. The command line does the same with <code>draftwake verify this-file.html</code>. Both walk every entry in order, then rebuild this page from the log and compare the two.</p>
+<p>The full log is stored inside this file. <code>draftwake verify this-file.html</code> walks every entry in order, then rebuilds this page from the log and compares the two.</p>
 <p class="meta">${num(s.entries)} entries. Fingerprint of the last entry: <code>${head}</code></p>
 
 ${

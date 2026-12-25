@@ -2,7 +2,7 @@ name: site
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'vitest.config.ts', 'scripts/build-site.ts', 'packages/core/src/record/**', 'packages/eval/baseline.json', '.github/workflows/site.yml']
+    paths: ['site/**', 'vitest.config.ts', 'package.json', 'scripts/build-site.ts', '.github/workflows/site.yml']
   workflow_dispatch:
 permissions:
   contents: read

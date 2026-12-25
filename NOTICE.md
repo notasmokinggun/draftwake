@@ -20,6 +20,15 @@ same reason: they came from two commercial advice sites. Delete `liang2023.jsonl
 `recorded-liang2023.json` if that is not acceptable to you. The harness runs without them, but the
 native and non-native buckets will be empty.
 
+## The Grey Zone website
+
+`site/crowd.json` and `site/samples.json` hold texts from other people. `site/texts.txt` lists the source and
+licence of each group and is published with the site. The learner essays (PELIC) are **non-commercial only**:
+replace them before charging for anything built on this.
+
+`site/model.txt` holds 65,536 hashed weights and no text. It was trained on those sets plus others that may not
+be redistributed (BAWE, TOEFL11, Lang-8, Reuters, r/WritingPrompts and student essays, through Ghostbuster data).
+
 ## WordNet 3.0
 
 `packages/core/src/gate/wordnet-antonyms.ts` is derived from WordNet 3.0 under this licence:

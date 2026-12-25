@@ -1,178 +1,92 @@
-<!doctype html>
-<html lang="en" data-type="software">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Draftwake: a writing record for students and authors</title>
-<meta name="description" content="Draftwake logs what you type, paste and delete while you write, on your own computer, and exports one file anyone can check.">
-<meta name="page-type" content="software">
-<meta name="site-kind" content="software">
-<meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="Draftwake">
-<meta property="og:description" content="A writing record for students and authors, and a check for anyone who receives one.">
-<!-- Inline styles are allowed only because the report shown in the frame carries its own. No outside host is. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="literata.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Grey Zone: an AI detector that shows its doubt</title>
+<meta name="description" content="Paste a text and see where it lands among 2,268 real ones, who wrote the 100 that score closest, and where nobody can tell.">
+<meta property="og:title" content="Grey Zone: an AI detector that shows its doubt">
+<meta property="og:description" content="Paste a text and see where it lands among 2,268 real ones, who wrote the 100 that score closest, and where nobody can tell.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="nav">
-  <div class="wrap nav__bar">
-    <a class="skip" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><svg viewBox="0 0 40 24" aria-hidden="true"><path class="b" d="M2 22.500h11l5-6h7V8h5l8-3"/><path d="M2 18h9l5-6h6V4h7l9-2.500"/></svg>Draftwake</a>
-    <nav class="nav__links" id="menu" aria-label="Main">
-      <a href="#log">Log</a>
-      <a href="#report">Report</a>
-      <a href="#detectors">Detectors</a>
-      <a href="#limits">Limits</a>
-      <a class="nav__cta" href="#check">Check a report</a>
-    </nav>
-    <a class="btn btn--primary" href="#check">Check a report</a>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5.500h14"/><path d="M2 12.500h14"/></svg></button>
-  </div>
+<header class="band brand">
+  <a href="./"><svg viewBox="0 0 38 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e5533d"/><circle cx="26" cy="12" r="12" fill="#1fb1c7"/><path d="M19 2.25a12 12 0 0 1 0 19.5a12 12 0 0 1 0-19.5z" fill="#828282"/></svg>Grey Zone</a>
+  <nav aria-label="On this page"><a href="#test">Test results</a><a href="#limits">Limits</a></nav>
 </header>
-
-<main id="top">
-<section class="hero" aria-labelledby="h-hero">
-  <div class="wrap"><div class="hero-text">
-  <div class="split">
-    <h1 id="h-hero">A writing record for students and authors</h1>
-    <div>
-      <p class="lead">Draftwake logs what you type, paste and delete. If someone asks how a text was made, you hand over one file they can check.</p>
-      <div class="btn-row">
-        <a class="btn btn--primary" href="#check">Check a report</a>
-        <a class="btn btn--secondary" href="#report">See the report</a>
-      </div>
-    </div>
-  </div>
-  <div class="chart"><svg id="wake" role="img" aria-labelledby="shares" preserveAspectRatio="none"></svg></div>
-  <div class="split hero__desk">
-    <div>
-      <label for="draft">Write here, then paste a line in</label>
-      <textarea id="draft" spellcheck="true" autocomplete="off" placeholder="Any sentence will do."></textarea>
-    </div>
-    <div class="reading">
-      <p id="origin" class="origin"></p>
-      <p id="shares"></p>
-      <p class="small">No account. Nothing you write here leaves this page.</p>
-    </div>
-  </div>
+<main>
+<div class="band top">
+  <h1>An AI detector that shows you the grey zone</h1>
+  <div class="lede"><p>Paste a text. It lands among 2,268 real ones, and you see who wrote the 100 that score closest.</p>
+  <button type="button" class="main" data-own>Check your text</button></div>
+</div>
+<section class="field" aria-label="The crowd: every dot is one text">
+  <div class="band"><div id="plot">
+    <canvas id="dots" role="img" aria-label="2,268 dots, one per text. Texts by people gather on the left, texts by AI on the right, and the two mix in the middle."></canvas>
+    <div class="ends" aria-hidden="true"><span class="p">Written by people</span><span class="a">Written by AI</span><span class="z" id="zoneName">Grey zone</span></div>
+    <p class="wait" id="wait">Loading the crowd…</p>
+    <div class="pins" id="pins" role="group" aria-label="Your passages on the scale"></div>
+    <div class="pop" id="pop" hidden></div>
   </div></div>
 </section>
-
-<section id="log" class="surface" aria-labelledby="h-log">
-  <div class="wrap">
-    <h2 id="h-log">The Draftwake log, entry by entry</h2>
-    <div class="split">
-      <div class="stack">
-        <p>Every edit becomes an entry with a fingerprint, and each fingerprint covers the one before it. Change any entry and the check stops there.</p>
-        <div class="btn-row">
-          <button id="tamper" type="button" class="btn btn--primary">Try changing one entry</button>
-          <button id="clear" type="button" class="btn btn--secondary">Start over</button>
-        </div>
-        <p id="verdict" class="verdict" role="status"></p>
-      </div>
-      <div class="window" data-ui>
-        <table aria-label="The last entries in the log">
-          <thead><tr><th scope="col">Entry</th><th scope="col" class="wide">Time</th><th scope="col">What happened</th><th scope="col" class="n wide">Fingerprint</th><th scope="col">Check</th></tr></thead>
-          <tbody id="rows"></tbody>
-        </table>
-      </div>
+<section class="band set" aria-label="Settings">
+  <label for="kind">Compare with
+    <select id="kind"><option value="any">All 2,268 texts</option><option value="student">Student writing</option><option value="news">News, magazines and blogs</option><option value="story">Stories and fiction</option></select></label>
+  <label class="slide" for="prior"><span id="priorText">Before reading it: 50 in 100 texts like this are AI</span>
+    <input type="range" id="prior" min="10" max="90" step="5" value="50"></label>
+</section>
+<section class="band work">
+  <div>
+    <div class="bar" id="samples" role="group" aria-label="Try a sample"></div>
+    <div id="editor" hidden>
+      <label for="draft" class="note draftnote">Your text stays on this page. English only, 100 words or more.</label>
+      <textarea id="draft" spellcheck="false" placeholder="Paste a page of writing"></textarea>
+      <div class="bar after"><button id="go" type="button" class="main">Check this text</button></div>
+      <p class="note" id="problem" role="status"></p>
+    </div>
+    <div id="reader"><p class="note" id="about"></p><div class="read" id="read"></div></div>
+  </div>
+  <div id="panel" aria-live="polite">
+    <h2 class="verdict" id="verdict"></h2>
+    <div class="hundred" id="hundred" aria-hidden="true"><i></i><i></i></div>
+    <div class="split"><span class="p" id="nPeople"></span><span class="a" id="nAi"></span></div>
+    <p class="say" id="say"></p>
+    <div class="near">
+      <header><h3 id="nearHead">Read the closest ones</h3><button id="hide" type="button" aria-pressed="false">Hide the authors and guess</button></header>
+      <p class="note" id="tally" role="status" hidden></p>
+      <ul id="near"></ul>
+      <button id="more" type="button">Show more texts</button>
+      <p class="note" id="hiddenNote"></p>
     </div>
   </div>
 </section>
-
-<section id="report" aria-labelledby="h-report">
-  <div class="wrap">
-    <h2 id="h-report">The Draftwake report a reader sees</h2>
-    <div class="split">
-      <div class="stack">
-        <p>One HTML file that makes no network calls and holds the full log. It opens with where the text started.</p>
-        <dl class="starts">
-          <div><dt>Typed</dt><dd>Keyed in while the record ran</dd></div>
-          <div><dt>Pasted</dt><dd>Brought in, writer unknown</dd></div>
-          <div><dt>Imported</dt><dd>There before the record began</dd></div>
-        </dl>
-      </div>
-      <div class="window window--page" data-ui>
-        <div><iframe id="page" title="The report for the text above" sandbox="allow-same-origin"></iframe></div>
-        <p><button id="save" type="button" class="btn btn--primary">Download this report</button></p>
-      </div>
-    </div>
-  </div>
+<section class="band test" id="test">
+  <h2>Test results: newer AI lands in the grey</h2>
+  <p class="lead">We held back about 7,500 passages the detector had never seen, then counted where each one landed. The figures are averages from training it nine times, because a single run can flatter it. It learned mostly from 2023 writing, so it knows that year’s AI best.</p>
+  <dl class="big" id="big"></dl>
+  <div class="keys" aria-hidden="true"><span><i class="kp"></i>Reads like people</span><span><i class="kg"></i>Grey zone</span><span><i class="ka"></i>Reads like AI</span></div>
+  <div class="rows" id="rows"></div>
 </section>
-
-<section id="detectors" class="surface" aria-labelledby="h-fpr">
-  <div class="wrap">
-    <h2 id="h-fpr">AI detectors flag non-native writers</h2>
-    <div class="split">
-      <div class="stack">
-        <p id="fpr-text"></p>
-        <p id="fpr-source"></p>
-      </div>
-      <div id="fpr" class="plot" data-ui></div>
-    </div>
-  </div>
-</section>
-
-<section id="limits" aria-labelledby="h-limits">
-  <div class="wrap">
-    <h2 id="h-limits">Limits of a Draftwake record</h2>
-    <div class="split">
-      <div class="stack">
-        <p>You control the computer and its clock, and nobody outside witnesses the record. A reader is free to weigh it as they like.</p>
-        <table class="status" aria-label="What is ready">
-          <tbody>
-          <tr><th scope="row">The record and the check on this page</th><td>Work today</td></tr>
-          <tr><th scope="row">App for your own computer</th><td>Built, not released yet</td></tr>
-          <tr><th scope="row">Recorder for Google Docs and Word</th><td>Built, not released yet. Tested only on copies of those pages</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="shore" data-ui>
-        <div>
-          <h3>In the record</h3>
-          <ul><li>What was typed</li><li>What was pasted</li><li>What was removed</li><li>When, and any gaps</li></ul>
-        </div>
-        <div>
-          <h3>Outside it</h3>
-          <ul><li>Who was at the keyboard</li><li>Who wrote a pasted line</li><li>Typing copied from another screen</li><li>A log made up from scratch</li></ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="check" class="surface" aria-labelledby="h-check">
-  <div class="wrap">
-    <h2 id="h-check">Check a Draftwake report</h2>
-    <div class="split">
-      <div class="stack">
-        <p>Choose the file a writer sent you. The check walks every entry in order and compares the page with its log. It runs here, and the file is not uploaded.</p>
-        <div class="btn-row">
-          <button id="choose" type="button" class="btn btn--primary">Check a report</button>
-          <button id="own" type="button" class="btn btn--secondary">Try the one above</button>
-        </div>
-        <input id="file" type="file" accept=".html,.jsonl" class="sr" tabindex="-1" aria-label="Report file">
-      </div>
-      <div id="drop" class="drop" role="status" data-ui>
-        <p class="drop__title" id="result">Drop a report here</p>
-        <p id="reason">An .html report or a .jsonl log, as Draftwake exported it.</p>
-        <dl id="facts" class="facts"></dl>
-      </div>
-    </div>
-    <footer class="legal split">
-      <p>Draftwake does not lower the chance of a detector flag and does not guarantee human authorship. You remain responsible for your institution’s disclosure rules.</p>
-      <ul>
-        <li>Draftwake, 2026</li>
-        <li><a href="licences.txt">Font licences</a></li>
-      </ul>
-    </footer>
-  </div>
+<section class="band limits" id="limits">
+  <div class="lede"><h2>Limits of this detector</h2>
+  <button type="button" class="main" data-own>Check your text</button></div>
+  <ul>
+    <li>It is not proof. About 1 in 200 passages by people still landed on the AI side, so nobody should be accused on a result from this page.</li>
+    <li>It is a small detector that runs in your browser. The big commercial ones separate the two groups better, and their grey zones are narrower. None we found lets you read the texts in them.</li>
+    <li>The newest models are barely tested here: 12 passages by one model, written by the same model that built this page.</li>
+    <li>It does not say which words moved the score, because that turns a check into a guide for getting round one.</li>
+  </ul>
 </section>
 </main>
+<footer class="band">
+  <p>Texts and test sets come from <a href="https://arxiv.org/abs/2305.15047">Ghostbuster</a> (Verma and others, 2023), <a href="https://arxiv.org/abs/2501.15654">People who frequently use ChatGPT</a> (Russell and others, 2025), <a href="https://arxiv.org/abs/2304.02819">GPT detectors are biased</a> (Liang and others, 2023), <a href="https://arxiv.org/abs/2401.05952">MixSet</a> (Zhang and others, 2024), <a href="https://doi.org/10.5281/zenodo.3991977">PELIC</a> (Juffs, Han and Naismith, 2020), RoFT, the 18F blog, eLife and Standard Ebooks. Longer ones are shown as excerpts. <a href="licences.txt">Licences</a></p>
+  <p>The grey zone is every score where at least 5 in 100 neighbours come from the other side, after the starting guess you set above. The test figures use a starting guess of 50 in 100.</p>
+</footer>
+<span id="zoneInk" hidden></span>
 <script type="module" src="site.js"></script>
 </body>
 </html>

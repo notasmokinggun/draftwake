@@ -1,0 +1,38 @@
+Texts shown on this site
+
+Texts longer than about 90 words are cut to an excerpt, marked with "…". Every other text in the crowd appears only as a dot with its kind, because its licence does not allow showing it.
+
+Texts written by AI
+- ChatGPT and Claude, 2023: Ghostbuster data, Verma, Fleisig, Tomlin and Klein 2023. CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+- GPT-4o, Claude 3.5 and o1-pro, 2024 and 2025: Russell, Karpinska and Iyyer 2025. MIT, below
+- Research abstracts by ChatGPT, 2023: Liang and others 2023. MIT, as declared by the authors
+- Claude Opus 5.6, 2026: written for this test
+
+Texts written by people
+- Class essays by English learners: Juffs, A., Han, N-R., and Naismith, B. (2020). The University of Pittsburgh English Language Corpus (PELIC). doi:10.5281/zenodo.3991977. CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/. For non-commercial use only. Names were removed by the university
+- Government blog posts: 18F, US General Services Administration. CC0 1.0
+- Research abstracts: eLife, CC BY 3.0 or 4.0. The DOI is beside each text
+- Fiction before 1925: public domain in the United States, transcribed by Standard Ebooks
+- Presidential speeches: public domain, via RoFT (Dugan and others 2022). MIT, below
+
+
+MIT licence, human_detectors
+
+Copyright (c) 2025 Jenna Russell
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+MIT licence, RoFT
+
+Copyright (c) 2022 Liam Dugan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
