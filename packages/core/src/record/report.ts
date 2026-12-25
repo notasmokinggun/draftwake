@@ -10,7 +10,7 @@ export interface ReportOptions {
 }
 
 /** Raise this whenever the page template changes. Pages from another version are not compared. */
-export const PAGE_FORMAT = '1';
+export const PAGE_FORMAT = '2';
 
 const esc = (s: string) =>
   s
@@ -37,10 +37,10 @@ function percent(n: number, of: number): string {
 }
 
 const COLOUR: Record<Source, string> = {
-  typed: '#2f5d8c',
-  pasted: '#c2571a',
+  typed: '#0b3145',
+  pasted: '#b3186d',
   imported: '#8a7a2a',
-  rewritten: '#8b3a78',
+  rewritten: '#2e7d5b',
 };
 const LABEL: Record<Source, string> = {
   typed: 'Typed',
@@ -260,7 +260,7 @@ ${gaps}</table></div>`
 <p>You are not obliged to accept this record. A short conversation with the writer about how a passage was developed will often tell you more.</p>
 
 <h2>Check it yourself</h2>
-<p>The full log is stored inside this file. With the Draftwake command line installed, run <code>draftwake verify this-file.html</code>. It walks every entry in order, then rebuilds this page from the log and compares the two.</p>
+<p>The full log is stored inside this file. Draftwake’s website has a checker that reads it in your browser without uploading it. The command line does the same with <code>draftwake verify this-file.html</code>. Both walk every entry in order, then rebuild this page from the log and compare the two.</p>
 <p class="meta">${num(s.entries)} entries. Fingerprint of the last entry: <code>${head}</code></p>
 
 ${

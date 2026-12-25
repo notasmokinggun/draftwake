@@ -6,10 +6,10 @@
   --page: #fff;
   --act: #1f5f8b;
   --act-ink: #fff;
-  --typed: #2f5d8c;
-  --pasted: #c2571a;
+  --typed: #0b3145;
+  --pasted: #b3186d;
   --imported: #8a7a2a;
-  --rewritten: #8b3a78;
+  --rewritten: #2e7d5b;
   --mark: #ffe7a3;
   --pick: #cfe4f3;
   --bad: #a3261d;
@@ -23,10 +23,10 @@
     --page: #14181c;
     --act: #7fb8dc;
     --act-ink: #10161b;
-    --typed: #6ea3d4;
-    --pasted: #e98a4f;
+    --typed: #8fc3d6;
+    --pasted: #ee6fb0;
     --imported: #c4b157;
-    --rewritten: #cf83bd;
+    --rewritten: #6fc29b;
     --mark: #5a4a14;
     --pick: #1e4258;
     --bad: #f0938b;

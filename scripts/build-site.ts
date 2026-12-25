@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { build } from 'esbuild';
 
@@ -41,4 +41,8 @@ const font = (pkg: string, file: string, as: string) =>
 font('literata', 'literata-latin-wght-normal.woff2', 'literata.woff2');
 font('literata', 'literata-latin-wght-italic.woff2', 'literata-italic.woff2');
 font('schibsted-grotesk', 'schibsted-grotesk-latin-wght-normal.woff2', 'schibsted.woff2');
+const licence = (pkg: string) => readFileSync(join(root, 'node_modules', '@fontsource-variable', pkg, 'LICENSE'), 'utf8').trim();
+writeFileSync(join(out, 'licences.txt'), `Literata\n\n${licence('literata')}\n\n\nSchibsted Grotesk\n\n${licence('schibsted-grotesk')}\n`);
+// Pages would otherwise run the files through Jekyll.
+writeFileSync(join(out, '.nojekyll'), '');
 console.log('built site/dist');
