@@ -1,0 +1,31 @@
+{
+  "name": "draftwake",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "draftwake": "node apps/cli/bin/draftwake.mjs",
+    "web": "node apps/cli/bin/draftwake.mjs serve",
+    "build": "node scripts/build.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "pnpm build && vitest run",
+    "test:ext": "pnpm build && vitest run apps/ext",
+    "eval": "node apps/cli/bin/draftwake.mjs eval",
+    "eval:gate": "node apps/cli/bin/draftwake.mjs eval --gate",
+    "ci": "pnpm typecheck && pnpm test && pnpm eval:gate"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.0",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
+    "fake-indexeddb": "^6.2.9",
+    "jszip": "^3.10.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

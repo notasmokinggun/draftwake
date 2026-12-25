@@ -1,0 +1,1433 @@
+/**
+ * Direct antonyms from WordNet 3.0, one group per word: the word, then its opposites.
+ * WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. Licence in NOTICE.md.
+ * Rebuild with scripts/vendor-antonyms.ts.
+ */
+export const WORDNET = `
+abactinal actinal|abaxial adaxial|abaxially adaxially|abducent adducent|abduct adduct
+abience adience|abient adient|ability inability|able unable|abnormal normal|abnormality normality
+abolish establish|aborad orad|aboral oral|above below|abranchiate branchiate|abridged unabridged
+abruptness gradualness|absence presence|absent present|absolute relative|absolve blame|absorb emit
+absorbable adsorbable|absorbency nonabsorbency|absorbent nonabsorbent|abstain consume
+abstemious gluttonous|abstract concrete|abstractly concretely|abstractness concreteness
+abundance scarcity|abundant scarce|abused unabused|acarpelous carpellate
+acatalectic catalectic hypercatalectic|acaudate caudate|acaulescent caulescent
+accelerate decelerate|acceleration deceleration|accentual quantitative syllabic
+accept refuse reject|acceptability unacceptability|acceptable unacceptable|acceptably unacceptably
+acceptance rejection|acceptive rejective|accessibility inaccessibility|accessible inaccessible
+accidentally deliberately|accommodating unaccommodating|accompanied unaccompanied
+accordant discordant|accuracy inaccuracy|accurate inaccurate|accurately inaccurately
+accusatorial inquisitorial|achiever loser|achlamydeous chlamydeous|achondritic chondritic
+achromatic chromatic|achromatinic chromatinic|acidic alkaline amphoteric|acidify alkalize
+acidity alkalinity|acknowledged unacknowledged|acquaintance stranger|acquisitive unacquisitive
+acquit convict|acquittal conviction|acrocarp pleurocarp|acrocarpous pleurocarpous
+acropetal basipetal|acroscopic basiscopic|act refrain|actable unactable|actinal abactinal
+actinomorphic zygomorphic|action inaction|activate inactivate|activation deactivation inactivation
+activator inhibitor|active dormant extinct inactive passive quiet stative|actively passively
+activeness inactiveness|activity inactivity|actual potential|acute chronic obtuse
+acutely chronically|acuteness obtuseness|acyclic cyclic|adaptability unadaptability
+adaptable unadaptable|adaptive maladaptive|adaxial abaxial|adaxially abaxially|add subtract
+addicted unaddicted|addictive nonaddictive|addition subtraction|additive subtractive
+addressed unaddressed|adducent abducent|adduct abduct|adequacy inadequacy|adequate inadequate
+adequately inadequately|adhesive nonadhesive|adiabatic diabatic|adience abience|adient abient
+adjective substantive|adjusted maladjusted unadjusted|admissibility inadmissibility
+admissible inadmissible|admit deny exclude reject|adnate connate|adoptable unadoptable
+adopted native|adoptive biological|adorned unadorned|adroit maladroit|adroitly maladroitly
+adscript subscript superscript|adsorbable absorbable|adsorbent nonadsorbent|adult juvenile
+adulterating purifying|advance back recede retreat|advantage disadvantage
+advantageous disadvantageous|advantageously disadvantageously|adventurous unadventurous
+advertently inadvertently|advisability inadvisability|advisable inadvisable|aerobic anaerobic
+aesthetic inaesthetic|aestivate hibernate|afebrile febrile|affected unaffected
+affectedness unaffectedness|afferent efferent|affinity consanguinity|affirm negate
+affirmation reversal|affirmative negative|affixed unaffixed|afloat aground|afraid unafraid|aft fore
+age rejuvenate|aged young|aggrade degrade|aggressive unaggressive|agitate calm|agitated unagitated
+agitation calmness|agnostic gnostic|agonist antagonist|agree disagree|agreeable disagreeable
+agreeableness disagreeableness|agreeably disagreeably|agreement disagreement|aground afloat
+ahead back|ahistorical historical|airworthy unairworthy|alarming unalarming|alcoholic nonalcoholic
+alert unalert|algorithmic heuristic|alienable inalienable|align skew|aligned nonaligned
+alignment nonalignment|alike unalike|aliquant aliquot|aliquot aliquant|alive dead
+alkaline acidic amphoteric|alkalinity acidity|alkalize acidify|all some|allochthonous autochthonous
+allogamy autogamy|allogeneic xenogeneic|allopathic homeopathic|allopathy homeopathy
+allopatric sympatric|allopatry sympatry|allow deny disallow|alphabetic analphabetic
+alterability unalterability|alterable unalterable|altered unaltered|alternate opposite
+alternating direct|altricial precocial|altruism egoism|altruistic egoistic|amateur professional
+amateurishly expertly|ambiguity unambiguity|ambiguous unambiguous|ambiguously unambiguously
+ambitious unambitious|ambitiously unambitiously|ambiversion extraversion introversion
+ambiversive extroversive introversive|amended unamended|ametabolic metabolic|ametropic emmetropic
+amicable hostile|amphibious aquatic terrestrial|amphitropous anatropous|amphoteric acidic alkaline
+ample meager|amply meagerly|anabatic katabatic|anabolic catabolic|anabolism catabolism
+anaclinal cataclinal|anadromous catadromous diadromous|anaerobic aerobic|anal oral
+analogous heterologous homologous|analogue digital|analphabetic alphabetic|analysis synthesis
+analytic synthetic|analyze synthesize|analyzed unanalyzed|anamorphism katamorphism
+anaphrodisia aphrodisia|anaphrodisiac aphrodisiac|anapsid diapsid|anastalsis peristalsis
+anastigmatic astigmatic|anatropous amphitropous|ancestor descendant|androgynous female male
+anemophilous entomophilous|anestrous estrous|anestrus estrus|angry unangry|angular rounded
+angularity roundness|anhydrous hydrous|animate inanimate|animated unanimated
+animateness inanimateness|anionic cationic|anisotropic isotropic|anisotropy isotropy
+annual biennial perennial|anode cathode|anodic cathodic|anonymous onymous|anovulation ovulation
+answer question|antagonist agonist synergist|antagonistic conciliatory synergistic|antapex apex
+antecedent subsequent|antemeridian postmeridian|antemortem postmortem|anterior posterior
+anteriority posteriority|anterograde retrograde|anti pro|anticatalyst catalyst
+anticholinergic cholinergic|anticlimactic climactic|anticlinal synclinal|anticyclone cyclone
+antimagnetic magnetic|antinode node|antipyretic pyretic|antiseptic septic|antitype type
+antonym synonym|antonymous synonymous|antrorse retrorse|aperiodic periodic|apetalous petalous
+apex antapex|aphelion perihelion|aphrodisia anaphrodisia|aphrodisiac anaphrodisiac
+aplacental placental|apoapsis periapsis|apocarpous syncarpous|apocrine eccrine|apogee perigee
+apojove perijove|apologetic unapologetic|apolune perilune|apophatism cataphatism
+aposelene periselene|appealable unappealable|appealing unappealing|appealingly unappealingly
+appear disappear|appearance disappearance|appendaged unappendaged|appetizing unappetizing
+appetizingness unappetizingness|applaud boo|applicability inapplicability|applied theoretical
+appointive elective|appositeness inappositeness|appreciate depreciate|appreciation depreciation
+appreciatively unappreciatively|approachability unapproachability|approachable unapproachable
+approbate reprobate|approbation disapprobation|appropriate inappropriate
+appropriately inappropriately|appropriateness inappropriateness|approval disapproval
+approve disapprove|approvingly disapprovingly|apropos malapropos|apteral peripteral
+aptitude inaptitude|aptness inaptness|aquatic amphibious terrestrial|aqueous igneous
+arbitrable nonarbitrable|arbitrary nonarbitrary|arboreal nonarboreal|arenaceous argillaceous
+argillaceous arenaceous|argumentative unargumentative|arm disarm|armament disarmament
+armed armless unarmed|arming disarming|armless armed|armored unarmored|arrange disarrange
+arranged disarranged|arrive leave|artesian subartesian|artful artless|artfulness artlessness
+articulate inarticulate|articulated unarticulated|articulately inarticulately|artificial natural
+artificially naturally|artless artful|artlessness artfulness|ascend descend|ascending descending
+ascent descent|asexual sexual|ashamed unashamed|ashamedly unashamedly|asleep awake
+assemble disassemble|assembly disassembly|assent dissent|assertive unassertive
+assertively unassertively|asset liability|assigned unassigned|assimilate dissimilate
+assisted unassisted|associate dissociate|association disassociation|associative nonassociative
+astigmatic anastigmatic|astigmatism stigmatism|astomatal stomatal|astomatous stomatous
+astringent nonastringent|asymmetrical symmetrical|asymmetrically symmetrically|asymmetry symmetry
+asynchronism synchronism|asynchronous synchronous|asyndetic syndetic|atheism theism|atomism holism
+atomistic holistic|atonal tonal|atonality tonality|atonic tonic|atonicity tonicity
+atrophied hypertrophied|attach detach|attachable detachable|attached detached unattached
+attack defend|attend miss|attendance nonattendance|attention inattention|attentive inattentive
+attentiveness inattentiveness|attract repel|attraction repulsion|attractive repulsive unattractive
+attractively unattractively|attractiveness unattractiveness|attributable unattributable
+attributive predicative|atypical typical|atypicality typicality|atypically typically
+audibility inaudibility|audible inaudible|audibly inaudibly|augmentation diminution|aunt uncle
+auspicious inauspicious|auspiciously inauspiciously|auspiciousness inauspiciousness
+authorized unauthorized|autochthonous allochthonous|autoecious heteroecious
+autogamous endogamous exogamous|autogamy allogamy|autogenous heterogenous
+autologous heterologous homologous|automatic manual|autotrophic heterotrophic
+autumnal summery vernal wintry|availability unavailability|available unavailable|avascular vascular
+avenged unavenged|avirulent virulent|avoid confront|avow disavow|awake asleep|awakened unawakened
+aware unaware|away home|awed unawed|awkward graceful|awkwardness gracefulness|awned awnless
+awnless awned|azonal zonal|back advance ahead front veer|backed backless|background foreground
+backhand forehand|backless backed|backward forward|bad good|badly well|badness goodness
+balance imbalance unbalance|balanced unbalanced|balconied unbalconied|banded unbanded
+baptized unbaptized|bar unbar|bare covered|barreled unbarreled|basic incidental|basipetal acropetal
+basiscopic acroscopic|beaked beakless|beakless beaked|bear bull|bearing nonbearing|beautiful ugly
+beautify uglify|beauty ugliness|becomingness unbecomingness|bedded bedless|bedless bedded|begin end
+beginning end ending middle|begrudge wish|behave misbehave|being nonbeing|belief unbelief
+believably unbelievably|believe disbelieve|believingly unbelievingly|bellied bellyless
+bellyless bellied|below above|belt unbelt|belted unbelted|bend straighten unbend
+beneficed unbeneficed|beneficence maleficence|beneficent maleficent|benevolence malevolence
+benevolently malevolently|benign malign malignant|benignancy malignancy|benignity malignity
+bequeath disinherit|beseeching imperative|best worst|better worse worsen|bettering worsening
+bibbed bibless|bibless bibbed|bicameral unicameral|bidirectional unidirectional
+biennial annual perennial|big little small|bigness littleness|bimodal unimodal|binaural monaural
+binaurally monaurally|bind unbind|binucleate mononuclear trinucleate|biological adoptive
+biped quadruped|bipedal quadrupedal|bipolar unipolar|birth death|bisexual heterosexual homosexual
+bivalent multivalent univalent|bivalve univalve|black white|blacken whiten|blame absolve
+blemished unblemished|blended unblended|bless curse|blessed cursed|blind sighted|block unblock
+blond brunet|bloodily bloodlessly|bloodless bloody|bloodlessly bloodily|bloody bloodless|blur focus
+bodied unbodied|boil freeze|bold timid|boldness timidity|bolt unbolt|boneless bony|bony boneless
+boo applaud|bordered unbordered|bore interest|born unborn|borrow lend|borrower lender
+bottlefeed breastfeed|bottom side top|bottomed bottomless|bottomless bottomed|bounce clear
+bound free unbound|bowed plucked|box unbox|boy girl|boycott patronise patronize
+brachycephalic dolichocephalic|bracteate ebracteate|braid unbraid|brainwashed unbrainwashed
+branchiate abranchiate|branchless branchy|branchy branchless|branded unbranded|brave cowardly timid
+break keep make repair|breakable unbreakable|breakableness unbreakableness|breasted breastless
+breastfeed bottlefeed|breastless breasted|breathing breathless|breathless breathing
+bridgeable unbridgeable|bridle unbridle|bright dull|brighten darken|brightness dullness
+broadly narrowly|broken unbroken|brother sister|brotherly sisterly|brunet blond|buckle unbuckle
+bull bear|burden unburden|burdened unburdened|buried unburied|busy idle|button unbutton
+buttoned unbuttoned|buy sell|cacodemon eudemon|cacophonous euphonious|caducous persistent
+calced discalced|calcicolous calcifugous|calcifugous calcicolous|calcify decalcify
+calculable incalculable|calm agitate stormy|calmness agitation|camphorated uncamphorated
+campylotropous orthotropous|capability incapability|capable incapable|capableness incapableness
+capacity incapacity|capitalism socialism|capitalistic socialistic|captor liberator|cardinal ordinal
+careful careless|carefully carelessly|carefulness carelessness|careless careful
+carelessly carefully|carelessness carefulness|carinate ratite
+carnivorous herbivorous insectivorous omnivorous|carpellate acarpelous|carpeted uncarpeted
+carved uncarved|cash credit|castrated uncastrated|catabolic anabolic|catabolism anabolism
+cataclinal anaclinal|catadromous anadromous diadromous|catalectic acatalectic hypercatalectic
+catalyst anticatalyst|cataphatism apophatism|catarrhine leptorrhine platyrrhine
+categorem syncategorem|categorematic syncategorematic|categoreme syncategoreme|cathode anode
+cathodic anodic|cationic anionic|caudal cephalic|caudate acaudate|caulescent acaulescent
+cauline radical|caulked uncaulked|causative noncausative|caution incaution|cautious incautious
+cautiously incautiously|ceilinged floored|cellular noncellular|cenobite eremite|cenobitic eremitic
+cenogenesis palingenesis|cenogenetic palingenetic|censored uncensored|center left right
+central peripheral|centralise decentralise|centrality marginality|centralization decentralization
+centralize decentralize|centralized decentralized|centralizing decentralizing
+centrally peripherally|centrifugal centripetal|centripetal centrifugal|cephalic caudal
+cerebral emotional|ceremoniously unceremoniously|ceremoniousness unceremoniousness
+certain uncertain|certainty uncertainty|certified uncertified|certify decertify|chain unchain
+change stay|changeable unchangeable|changeableness changelessness|changed unchanged
+changelessness changeableness|characteristic uncharacteristic
+characteristically uncharacteristically|charge discharge|charged uncharged|charitable uncharitable
+chartered unchartered|chaste unchaste|cheap expensive|cheaply expensively|cheer complain
+cheerful depressing|cheerfully cheerlessly|cheerfulness cheerlessness uncheerfulness
+cheerlessly cheerfully|cheerlessness cheerfulness|child parent|chivalrously unchivalrously
+chlamydeous achlamydeous|cholinergic anticholinergic|chondritic achondritic|christian unchristian
+chromatic achromatic diatonic|chromatinic achromatinic|chronic acute|chronically acutely
+cismontane tramontane|citizen noncitizen|civil sidereal uncivil|civilian military serviceman
+civility incivility|civilized noncivilized|civilly uncivilly|claim disclaim forfeit
+clarify obfuscate|clarity obscurity opacity|clasp unclasp|classical nonclassical
+classicist romanticist|classification declassification|classified unclassified|classify declassify
+clean dirty unclean|cleanliness uncleanliness|cleanness dirtiness
+clear bounce cloudy opaque unclear|cleared uncleared|clearheaded confused|clearness unclearness
+clement inclement|clergy laity|clergyman layman|climactic anticlimactic|clip unclip
+clockwise counterclockwise|clog unclog|close distant open|closed open|closeness openness
+closing opening|clothed unclothed|cloudy clear|clutter unclutter|coarse fine|coarsely finely
+coastal inland|coated uncoated|cognizance incognizance|coherence incoherence|coherent incoherent
+coherently incoherently|coil uncoil|coiled uncoiled|cold hot|coldhearted warmhearted
+coldness hotness|collapsible noncollapsible|collateral lineal|collected uncollected
+collective distributive|colonise decolonise|colonize decolonize|color colorlessness discolor
+colored uncolored|colorful colorless|colorless colorful|colorlessness color|colourful colourless
+colourless colourful|columned noncolumned|combed uncombed|combinative noncombinative
+combined uncombined|combustible noncombustible|comedy tragedy|comfort discomfort
+comfortable uncomfortable|comfortably uncomfortably|commensurate incommensurate
+commercial noncommercial|commissioned noncommissioned|committed uncommitted|commodious incommodious
+common individual uncommon|commonality individuality|commonness uncommonness
+communicate excommunicate|communicative uncommunicative|communicativeness uncommunicativeness
+commutable incommutable|compact loose|comparable incomparable|comparably incomparably
+compartmented uncompartmented|compassionate uncompassionate|compatibility incompatibility
+compatible incompatible|compatibly incompatibly|competence incompetence|competent incompetent
+competently incompetently|competition cooperation|competitive noncompetitive
+competitively noncompetitively|complain cheer|complaining uncomplaining
+complainingly uncomplainingly|complete incomplete|completeness incompleteness|complex simple
+complexity simplicity|compliance noncompliance|compliant defiant|complicate simplify
+complimentary uncomplimentary|composed discomposed|composure discomposure|compound simple
+comprehensibility incomprehensibility|comprehensible incomprehensible|comprehension incomprehension
+comprehensive noncomprehensive|comprehensively noncomprehensively|compress decompress
+compressibility incompressibility|compressible incompressible|compression decompression
+compromising uncompromising|con pro|concave convex|concavely convexly|concealed unconcealed
+concealing revealing|conceit humility|concentrate deconcentrate|concentrated distributed
+concentration dilution distribution|concentric eccentric|concentricity eccentricity
+conception misconception|concern unconcern|concerned unconcerned|conciliatory antagonistic
+concise prolix|conclusive inconclusive|conclusively inconclusively|conclusiveness inconclusiveness
+concrete abstract|concretely abstractly|concreteness abstractness|conditional unconditional
+conditionally unconditionally|conditioned unconditioned|conductive nonconductive
+conductor insulator|confidence diffidence|confident diffident|confine free
+confined invasive unconfined|confirmed unconfirmed|conform deviate|conformism nonconformism
+conformist nonconformist|conformity nonconformity|confront avoid|confused clearheaded
+congenial uncongenial|congeniality uncongeniality|congruent incongruent|congruity incongruity
+congruous incongruous|congruousness incongruousness|conjunct disjunct|conjunctive disjunctive
+connate adnate|connect disconnect|connected unconnected
+connectedness disconnectedness unconnectedness|connotative denotative|conquerable unconquerable
+consanguinity affinity|conscientious unconscientious|conscientiousness unconscientiousness
+conscious unconscious|consciously unconsciously|consciousness unconsciousness|consecrate desecrate
+consecrated desecrated|consequence inconsequence|consequentially inconsequentially
+conservative liberal|conserve waste|considerable inconsiderable|considerate inconsiderate
+considerately inconsiderately|consideration inconsideration|consistency inconsistency
+consistent inconsistent|consistently inconsistently|consolable inconsolable|consonant vowel
+consonantal vocalic|conspicuous inconspicuous|conspicuously inconspicuously
+conspicuousness inconspicuousness|constancy inconstancy|constant inconstant
+constipated unconstipated|constitutional unconstitutional|constitutionally unconstitutionally
+constricted unconstricted|construction misconstruction|constructive destructive
+constructiveness destructiveness|consume abstain|consummated unconsummated|consumptive generative
+contaminate decontaminate|contaminated uncontaminated|contamination decontamination
+contemptible estimable|content discontent|contented discontented|contentment discontentment
+contestable incontestable|contested uncontested|continent incontinent|continental intercontinental
+continual sporadic|continuance discontinuance|continuation discontinuation|continue discontinue
+continued discontinued|continuity discontinuity|continuous discontinuous|contract expand
+contracted expanded|contraction expansion|contraindicate indicate|contraindication indication
+contralateral ipsilateral|contrasty flat|controlled uncontrolled|controversial uncontroversial
+controversially uncontroversially|convenience inconvenience|convenient inconvenient
+conveniently inconveniently|conventional nuclear unconventional|conventionality unconventionality
+conventionally unconventionally|converge diverge|convergence divergence|convergency divergency
+convergent divergent|convertibility inconvertibility|convertible inconvertible|convex concave
+convexly concavely|convict acquit|conviction acquittal|convinced unconvinced
+convincing unconvincing|convincingly unconvincingly|cooked raw|cool heat warm
+cooperation competition|cooperative uncooperative|coordinating subordinating
+coordination incoordination|cork uncork|corporeal incorporeal|corporeality incorporeality
+correct falsify incorrect|corrected uncorrected|correctly incorrectly|correctness incorrectness
+corrigible incorrigible|corrupt incorrupt|corruptibility incorruptibility|corruptness incorruptness
+cortex medulla|cosmopolitan endemic provincial|costive laxative|counterclockwise clockwise
+counterfactuality factuality|counterfeit genuine|counterrevolutionary revolutionary|couple uncouple
+courage cowardice|courteous discourteous|courteously discourteously|courtesy discourtesy
+cousinly uncousinly|cover uncover|covered bare|covert overt|covertly overtly|cowardice courage
+cowardly brave|crannied uncrannied|crate uncrate|creative uncreative|creativeness uncreativeness
+credibility incredibility|credible incredible|credibly incredibly|credit cash debit|creditor debtor
+credulous incredulous|credulously incredulously|crescendo decrescendo
+criminalisation decriminalisation|criminalise decriminalise|criminalization decriminalization
+criminalize decriminalize|critical noncritical uncritical|critically uncritically|criticize praise
+crooked straight|crookedness straightness|cross uncross|crossbred purebred|crossed uncrossed
+crosswise lengthwise|crowded uncrowded|crowned uncrowned|crucial noncrucial|cry laugh
+crystalline noncrystalline|crystallized uncrystallized|cubic linear planar|cultivated uncultivated
+curability incurability|curable incurable|curableness incurableness|curdle homogenise homogenize
+curious incurious|curliness straightness|curly straight|current noncurrent|curse bless
+cursed blessed|cursorial fossorial|curtained curtainless|curtainless curtained|curved straight
+cut uncut|cyclic acyclic noncyclic|cyclone anticyclone|damaged undamaged|danger safety
+dangerous safe|dangerousness safeness|dark light|darken brighten lighten|darkness lightness
+datable undatable|daughter son|day night|deactivation activation|dead alive live living
+deaden enliven|deaf hearing|death birth|debilitating invigorating|debit credit|debtor creditor
+decalcify calcify|deceive undeceive|decelerate accelerate|deceleration acceleration
+decency indecency|decent indecent|decently indecently|decentralization centralization
+decentralize centralise centralize|decentralized centralized|decentralizing centralizing
+decertify certify|deciduous evergreen|deciphered undeciphered|decision indecision
+decisive indecisive|decisively indecisively|decisiveness indecisiveness|declarative interrogative
+declaratory interrogatory|declared undeclared|declassification classification|declassify classify
+decline improvement|decode encode|decolonise colonise|decolonize colonize|decompress compress
+decompression compression|deconcentrate concentrate|decontaminate contaminate
+decontamination contamination|decorous indecorous|decorously indecorously
+decorousness indecorousness|decorum indecorum|decrease increase|decreased increased
+decreasing increasing|decrement increment|decrescendo crescendo|decriminalisation criminalisation
+decriminalise criminalise|decriminalization criminalization|decriminalize criminalize
+dedicated undedicated|dedifferentiate differentiate|deductible nondeductible|deductive inductive
+deep shallow|deepness shallowness|defeasible indefeasible|defeat victory|defeated undefeated
+defence offence|defend attack prosecute|defendant plaintiff|defense offense prosecution
+defensive offensive|defensively offensively|defiant compliant|deficit lead|defined undefined
+definite indefinite|deflate inflate|deflation disinflation inflation|deflationary inflationary
+defuse fuse|deglycerolize glycerolize|degrade aggrade|dehiscent indehiscent|dehumanize humanize
+dehumidify humidify|dehydrate hydrate|dehydrogenate hydrogenate|dejected elated|delay rush
+deliberately accidentally|delicate rugged|delineated undelineated|demagnetise magnetise
+demagnetize magnetize|demand supply|demanding undemanding|dematerialise materialise
+dematerialize materialize|demerit merit|demilitarise militarise|demilitarize militarize
+demobilise mobilise|demobilization mobilization|demobilize mobilize|democratic undemocratic
+democratically undemocratically|demonetization monetization|demonstrative undemonstrative
+demote promote|demotion promotion|demulsify emulsify|demystify mystify|demythologize mythologize
+denationalise nationalise|denationalization nationalization|denationalize nationalize
+denaturalize naturalize|denazify nazify|deniable undeniable|denitrify nitrify
+denotative connotative|deny admit allow|deodorize odorize|deodourise odourise|deoxidise oxidise
+deoxidize oxidize|depart stay|dependability undependability|dependable undependable
+dependableness undependableness|dependably undependably|dependent independent
+depersonalise personalise|depersonalize personalize|depigmentation pigmentation|deposit withdraw
+depreciate appreciate|depreciation appreciation|depress elate|depressant stimulative
+depressing cheerful|depression elation|depressurise pressurise|depressurize pressurize
+deprive enrich|deregulate regulate|derequisition requisition|derestrict restrict
+derivational inflectional|derived underived|desalinate salinate|descend ascend|descendant ancestor
+descending ascending|descent ascent|descriptive prescriptive undescriptive|desecrate consecrate
+desecrated consecrated|desegregate segregate|desensitise sensitise|desensitize sensitize
+desensitizing sensitizing|deservedly undeservedly|designed undesigned|desirability undesirability
+desirable undesirable|desirous undesirous|despair hope|destabilisation stabilisation
+destabilise stabilise stabilize|destabilization stabilization|destabilize stabilize
+destalinize stalinize|destroyed preserved|destructibility indestructibility
+destructible indestructible|destructive constructive|destructiveness constructiveness
+desynchronise synchronise|desynchronization synchronization|desynchronize synchronize
+desynchronizing synchronizing|detach attach|detachable attachable|detached attached
+detected undetected|deteriorate recuperate|determinable indeterminable|determinate indeterminate
+determined undetermined|dethrone enthrone|detransitivize transitivize|detribalisation tribalisation
+detribalization tribalization|developed undeveloped|development nondevelopment|deviate conform
+devitalize vitalize|devoice voice|devolution evolution|dextral sinistral
+dextrorotation levorotation|diabatic adiabatic|diachronic synchronic
+diadromous anadromous catadromous|diapsid anapsid|diatonic chromatic|diclinous monoclinous
+dicotyledonous monocotyledonous|differ equal|difference sameness|different same
+differentiate dedifferentiate integrate|differentiated undifferentiated|difficult easy
+difficulty ease|diffidence confidence|diffident confident|digestibility indigestibility
+digestible indigestible|digital analogue|digitigrade plantigrade|dignified undignified
+diligent negligent|diluted undiluted|dilution concentration|diminution augmentation|dimmed undimmed
+dioecious monoecious|diploid haploid polyploid|diplomatic undiplomatic
+diplomatically undiplomatically|direct alternating indirect inverse retrograde
+directional omnidirectional|directly indirectly|directness indirectness|dirtiness cleanness
+dirty clean|disable enable|disabling enabling|disadvantage advantage|disadvantageous advantageous
+disadvantageously advantageously|disagree agree|disagreeable agreeable
+disagreeableness agreeableness|disagreeably agreeably|disagreement agreement|disallow allow
+disappear appear|disappearance appearance|disapprobation approbation|disapproval approval
+disapprove approve|disapprovingly approvingly|disarm arm|disarmament armament|disarming arming
+disarrange arrange|disarranged arranged|disassemble assemble|disassembly assembly
+disassociation association|disavow avow|disbelieve believe|discalced calced
+discernible indiscernible|discerning undiscerning|discharge charge enlist|discipline indiscipline
+disclaim claim|discolor color|discomfort comfort|discomposed composed|discomposure composure
+disconnect connect|disconnectedness connectedness|discontent content|discontented contented
+discontentment contentment|discontinuance continuance|discontinuation continuation
+discontinue continue|discontinued continued|discontinuity continuity|discontinuous continuous
+discordant accordant|discourage encourage|discouragement encouragement|discouraging encouraging
+discouragingly encouragingly|discourteous courteous|discourteously courteously|discourtesy courtesy
+discreet indiscreet|discreetly indiscreetly|discriminate indiscriminate
+discriminating undiscriminating|disembark embark|disembarkation embarkation
+disembarrassment embarrassment|disenchant enchant|disenchanted enchanted|disenfranchise enfranchise
+disenfranchised enfranchised|disenfranchisement enfranchisement|disengage engage
+disentangle entangle|disequilibrium equilibrium|disesteem esteem|disfluency fluency
+dishearten hearten|dishonest honest|dishonestly honestly|dishonesty honesty|dishonor honor
+dishonorable honorable|dishonorableness honorableness|dishonorably honorably|disincarnate incarnate
+disincentive incentive|disinclination inclination|disinclined inclined|disinfect infect
+disinflation deflation inflation|disingenuous ingenuous|disingenuousness ingenuousness
+disinherit bequeath|disintegrate integrate|disintegrative integrative|disjoin join
+disjunct conjunct|disjunctive conjunctive|dislike like liking|disliked liked|dislodge lodge
+disloyal loyal|disloyally loyally|disloyalty loyalty|disobedience obedience|disobedient obedient
+disobediently obediently|disobey obey|disoblige oblige|disorder order|disordered ordered
+disorderliness orderliness|disorderly orderly|disorganise organise|disorganize organize
+disorganized organized|disorient orient|disorienting orienting|disparage flatter
+dispensability indispensability|dispensable indispensable|dispensableness indispensableness
+displease please|displeased pleased|displeasing pleasing|disposable nondisposable|dispose indispose
+disproportion proportion|disproportionate proportionate|disproportionately proportionately
+disprove prove|disqualify qualify|disreputability reputability|disreputable reputable
+disreputably reputably|disrepute repute|disrespect respect|disrespectful respectful
+disrespectfully respectfully|dissatisfaction satisfaction|dissatisfy satisfy|dissent assent
+disservice service|dissimilar similar|dissimilarity similarity|dissimilate assimilate
+dissimilitude similitude|dissociate associate|dissonance harmony|dissuade persuade
+dissuasion persuasion|dissuasive persuasive|distal mesial proximal|distant close
+distinct indistinct|distinctness indistinctness|distinguishable indistinguishable
+distributary tributary|distributed concentrated|distribution concentration|distributive collective
+distrust trust|distrustful trustful|distrustfully trustfully|disunify unify|disunion union
+diurnal nocturnal|diverge converge|divergence convergence|divergency convergency
+divergent convergent|diversified undiversified|diversify specialise specialize|divest invest
+divide multiply unite|divided united|divisible indivisible|docile stubborn|dock undock
+documented undocumented|dolichocephalic brachycephalic|domestic foreign undomestic
+dominant recessive subordinate|domineering submissive|dormant active|dorsal ventral|double single
+dove hawk|dovishness hawkishness|downgrade upgrade|download upload|downmarket upmarket
+downriver upriver|downstage upstage|downstairs upstairs|downstream upstream|downtick uptick
+downtime uptime|downtown uptown|downward upward|downwardly upwardly|downwards upwards
+downwind upwind|draftee volunteer|drained undrained|dramatic lyric undramatic
+dramatically undramatically|dress undress|drinkable undrinkable|drinker nondrinker|driver nondriver
+drunkenness soberness|dry phlegmy sweet wet|dryness wetness|due undue
+dull bright lively sharp sharpen|dullness brightness sharpness|dying nascent|dynamic undynamic
+dysgenic eugenic|dysgenics eugenics|dysphemism euphemism|dysphemistic euphemistic
+dysphoria euphoria|dysphoric euphoric|dystopia utopia|dystopian utopian|eager uneager|eared earless
+earless eared|earliness lateness|early late middle|earned unearned|earthly heavenly|ease difficulty
+east west|easterly westerly|eastern western|easy difficult uneasy|ebb tide|ebracteate bracteate
+eccentric concentric|eccentricity concentricity|eccrine apocrine|ecdemic endemic epidemic
+echoic nonechoic|ectomorphic endomorphic mesomorphic|edible inedible|edifying unedifying
+educated uneducated|effective ineffective|effectively ineffectively|effectiveness ineffectiveness
+effector receptor|effectually ineffectually|efferent afferent|effervescent noneffervescent
+efficacious inefficacious|efficaciously inefficaciously|efficacy inefficacy|efficiency inefficiency
+efficient inefficient|efficiently inefficiently|efflux influx|effortful effortless
+effortfulness effortlessness|effortless effortful|effortlessness effortfulness|egalitarian elitist
+egoism altruism|egoistic altruistic|egress ingress|elastic inelastic|elasticity inelasticity
+elate depress|elated dejected|elation depression|elective appointive|elegance inelegance
+elegant inelegant|elegantly inelegantly|eligibility ineligibility|eligible ineligible
+elitist egalitarian|eloquently ineloquently|embark disembark|embarkation disembarkation
+embarrassment disembarrassment|emersion immersion|emigrate immigrate|emit absorb
+emmetropic ametropic|emotional cerebral unemotional|emotionality unemotionality
+emotionally unemotionally|empirical theoretical|empirically theoretically|employable unemployable
+employed unemployed|employee employer|employer employee|employment unemployment|emptiness fullness
+empty fill full|emulsify demulsify|enable disable|enabling disabling|enchant disenchant
+enchanted disenchanted|enclosed unenclosed|encode decode|encourage discourage
+encouragement discouragement|encouraging discouraging|encouragingly discouragingly
+encumbered unencumbered|end begin beginning middle|endemic cosmopolitan ecdemic epidemic
+endergonic exergonic|ending beginning|endocentric exocentric|endocrine exocrine|endoergic exoergic
+endogamous autogamous exogamous|endogamy exogamy|endogenic exogenic|endogenous exogenous
+endomorphic ectomorphic mesomorphic|endothermic exothermic|endotoxin exotoxin|endowed unendowed
+energetic lethargic|enforce exempt|enforceable unenforceable|enforced unenforced
+enfranchise disenfranchise|enfranchised disenfranchised|enfranchisement disenfranchisement
+engage disengage|enjoy suffer|enlightened unenlightened|enlightening unenlightening
+enlightenment unenlightenment|enlist discharge|enliven deaden|enlivened unenlivened
+enrich deprive impoverish|entangle disentangle|enter exit|enterprising unenterprising
+enthrone dethrone|enthusiastic unenthusiastic|enthusiastically unenthusiastically
+entomophilous anemophilous|entozoic epizoic|environmentalism hereditarianism
+epidemic ecdemic endemic|epizoic entozoic|equal differ unequal|equality inequality
+equally unequally|equatorial polar|equilibrium disequilibrium|equipped unequipped
+equitable inequitable|equitably inequitably|equity inequity|equivalence nonequivalence
+equivocal unequivocal|equivocalness unequivocalness|eradicable ineradicable|erase record
+erect unerect|eremite cenobite|eremitic cenobitic|errancy inerrancy|esoteric exoteric
+essential inessential|essentiality inessentiality|establish abolish|established unestablished
+esteem disesteem|estimable contemptible|estivate hibernate|estrous anestrous|estrus anestrus
+ethical unethical|ethically unethically|eucaryotic procaryotic|eudemon cacodemon|eugenic dysgenic
+eugenics dysgenics|eukaryote prokaryote|eukaryotic prokaryotic|euphemism dysphemism
+euphemistic dysphemistic|euphonious cacophonous|euphoria dysphoria|euphoric dysphoric
+eusporangiate leptosporangiate|even odd uneven|evenly unevenly|evenness unevenness
+eventful uneventful|ever never|evergreen deciduous|evil good|evilness goodness|evitable inevitable
+evolution devolution|exact inexact|exactly inexactly|exactness inexactness|exaugural inaugural
+exchangeability unexchangeability|exchangeable unexchangeable|excitable unexcitable
+excited unexcited|exciting unexciting|excitingly unexcitingly|exclude admit include
+exclusion inclusion|exclusive inclusive|excommunicate communicate|exculpatory inculpatory
+excusable inexcusable|excusably inexcusably|exempt enforce nonexempt|exergonic endergonic
+exhale inhale|exhausted unexhausted|exhaustible inexhaustible|existence nonexistence
+existent nonexistent|exit enter|exocentric endocentric|exocrine endocrine|exoergic endoergic
+exogamous autogamous endogamous|exogamy endogamy|exogenic endogenic|exogenous endogenous
+exon intron|exoteric esoteric|exothermic endothermic|exotoxin endotoxin|expand contract
+expanded contracted|expansion contraction|expansive unexpansive|expatriate repatriate
+expected unexpected|expectedness unexpectedness|expedience inexpedience|expediency inexpediency
+expedient inexpedient|expediently inexpediently|expendable unexpendable|expensive cheap
+expensively cheaply|expensiveness inexpensiveness|experience inexperience|experienced inexperienced
+expertly amateurishly|expired unexpired|explicable inexplicable|explicit implicit
+explicitly implicitly|explicitness inexplicitness|explode implode|exploited unexploited
+exploratory nonexploratory|explosive nonexplosive|export import|exportable unexportable
+express local|expressible inexpressible|expressively inexpressively|extant extinct
+extended unextended|extensile nonextensile|extension flexion|extensive intensive|extensor flexor
+exterior interior|external internal|externally internally|extinct active extant|extinguish ignite
+extinguishable inextinguishable|extracellular intracellular|extramural intramural
+extraordinariness ordinariness|extraordinary ordinary|extrasensory sensory
+extraterritorial territorial|extraversion ambiversion introversion|extricable inextricable
+extrinsic intrinsic|extrospective introspective|extroversive ambiversive introversive
+extrovert introvert|extrusive intrusive|eyed eyeless|eyeless eyed|faced faceless|faceless faced
+faceted unfaceted|factuality counterfactuality|facultative obligate|fail manage pass succeed
+failing passing|failure success|faintheartedness stoutheartedness|fair foul unfair|fairly unfairly
+fairness unfairness|faithful unfaithful|faithfully unfaithfully|faithfulness unfaithfulness
+fall rise|fallibility infallibility|fallible infallible|falling rising|false true|falsehood truth
+falsify correct|falsity truth|fame infamy|familiar strange unfamiliar|familiarity unfamiliarity
+fancy plain|far near|farness nearness|farsighted nearsighted|fashionable unfashionable
+fashionably unfashionably|fast slow|fasten unfasten|fastened unfastened|fastidious unfastidious
+fat thin|fatal nonfatal|father mother|fathomable unfathomable|fatness leanness|fatty nonfat
+fauna flora|favorable unfavorable|favorableness unfavorableness|favorably unfavorably
+favourableness unfavourableness|fear fearlessness|fearfully fearlessly|fearfulness fearlessness
+fearlessly fearfully|fearlessness fear fearfulness|feasibility infeasibility|feathered unfeathered
+febrile afebrile|federal unitary|feed starve|feelingly unfeelingly|felicitous infelicitous
+felicitously infelicitously|felicity infelicity|female androgynous male|femaleness maleness
+feminine masculine neuter|femininity masculinity|ferned fernless|fernless ferned|fertile sterile
+fertility infertility|few many|fewer more|fewest most|fictional nonfictional|fidelity infidelity
+figurative literal|figuratively literally|figure ground|filial parental|fill empty|filled unfilled
+financial nonfinancial|find lose|fine coarse|finely coarsely|fingered fingerless
+fingerless fingered|finish start|finished unfinished|finite infinite|finitely infinitely
+finiteness infiniteness|fire hire|first last second|fissile nonfissile|fissionable nonfissionable
+fit unfit|fitness unfitness|fixed unfixed|fixedness looseness|flat contrasty natural sharp
+flatten sharpen|flatter disparage|flattering unflattering|fledged unfledged
+flexibility inflexibility|flexible inflexible|flexibly inflexibly|flexion extension|flexor extensor
+float sink|floored ceilinged|flora fauna|flowering flowerless|flowerless flowering
+fluency disfluency|focus blur|focused unfocused|foe friend|fold unfold|follow precede
+follower leader|following leading|folly wisdom|foolish wise|foolishly wisely|foot head
+footed footless|footless footed|forbid permit|forceful forceless|forceless forceful|fore aft
+foreground background|forehand backhand|foreign domestic native|foreignness nativeness
+forfeit claim|forget mind remember|forgettable unforgettable|forgivably unforgivably
+forgiving unforgiving|forgivingly unforgivingly|formal informal|formalism imitation
+formality informality|formally informally|formed unformed|former latter|forte piano
+fortissimo pianissimo|fortunate unfortunate|fortunately unfortunately|forward backward reverse
+fossorial cursorial|foul fair|found lost|fractional whole|fragrant malodorous|frail robust
+framed unframed|fraternal identical|free bound confine obstruct unfree|freelance salaried
+freeze boil unfreeze|frequent infrequent|frequently infrequently|fresh preserved salty stale
+freshness staleness|fretted unfretted|friend foe|friendliness unfriendliness
+friendly hostile unfriendly|frivolity seriousness|frivolous serious|front back rear|frozen unfrozen
+fruitful unfruitful|fruitfully fruitlessly|fruitfulness fruitlessness|fruitlessly fruitfully
+fruitlessness fruitfulness|fueled unfueled|full empty thin|fullness emptiness|function malfunction
+functional nonfunctional organic|functioning malfunctioning|funded unfunded|furnished unfurnished
+furrowed unfurrowed|fuse defuse|future past present|futurity pastness presentness|gabled hipped
+gain loss reduce|gaseous liquid solid|gather spread|gathered ungathered|geared ungeared
+general local particular specific|generalist specialist|generality particularity|generalize specify
+generally specifically|generative consumptive|generic varietal|generosity stinginess
+generous stingy ungenerous|genuine counterfeit|genuineness spuriousness|geocentric heliocentric
+geographic magnetic|geometrically linearly|germfree germy|germy germfree|girl boy|give take
+glad sad|gladden sadden|glazed unglazed|glorious inglorious|gloved gloveless|gloveless gloved
+gluttonous abstemious|glycerolize deglycerolize|gnostic agnostic|godliness ungodliness
+good bad evil|goodness badness evilness|graceful awkward|gracefully gracelessly ungracefully
+gracefulness awkwardness|gracelessly gracefully|gracious ungracious|graciously ungraciously
+graciousness ungraciousness|gradual steep sudden|gradualness abruptness|grammatical ungrammatical
+grammatically ungrammatically|granter withholder|grassless grassy|grassy grassless
+grateful ungrateful|gratefully ungratefully|gratitude ingratitude|gravitation levitation
+gravity levity|greater lesser|green ripe|greenness ripeness|gregarious ungregarious
+groomed ungroomed|gross net|ground figure|grudgingly ungrudgingly|guided unguided|guilt innocence
+guilty innocent|gusseted ungusseted|gutless gutsy|gutlessness gutsiness|gutsiness gutlessness
+gutsy gutless|hairiness hairlessness|hairless hairy|hairlessness hairiness|hairy hairless
+half whole|handed handless|handled handleless|handleless handled|handless handed
+haploid diploid polyploid|happily sadly unhappily|happiness sadness unhappiness|happy unhappy
+hard soft|hardball softball|harden soften|hardened soft|hardhearted softhearted|hardness softness
+hardware software|harmful harmless|harmfully harmlessly|harmless harmful|harmlessly harmfully
+harmonic nonharmonic|harmonious inharmonious|harmony dissonance|harness unharness|hate love
+hateful lovable|hatless hatted|hatted hatless|have lack|hawk dove|hawkishness dovishness
+head foot rear tail|headed headless unheaded|headless headed|healthful unhealthful
+healthfulness unhealthfulness|healthy unhealthy|hearing deaf|hearten dishearten|heat cool
+heavenly earthly|heavily lightly|heaviness lightness|heavy light|heedful heedless
+heedfulness heedlessness|heedless heedful|heedlessness heedfulness|heliocentric geocentric
+helpful unhelpful|helpfully unhelpfully|herbivorous carnivorous insectivorous omnivorous|here there
+hereditarianism environmentalism|hereness thereness|hesitantly unhesitatingly
+heterocercal homocercal|heterodactyl zygodactyl|heteroecious autoecious|heterogeneity homogeneity
+heterogeneous homogeneous|heterogenous autogenous|heterologous analogous autologous homologous
+heterosexual bisexual homosexual|heterotrophic autotrophic|heterozygosity homozygosity
+heterozygous homozygous|heuristic algorithmic|hibernate aestivate estivate|hide show
+hierarchical nonhierarchical|high low|highland lowland|highness lowness|hipless hipped
+hipped gabled hipless|hire fire|historical ahistorical|hit miss|hitch unhitch|holiness unholiness
+holism atomism|holistic atomistic|hollow solid|hollowness solidity|holophytic holozoic
+holozoic holophytic|holy unholy|home away|homeopathic allopathic|homeopathy allopathy
+homocercal heterocercal|homogeneity heterogeneity|homogeneous heterogeneous|homogenise curdle
+homogenize curdle|homologous analogous autologous heterologous|homosexual bisexual heterosexual
+homozygosity heterozygosity|homozygous heterozygous|honest dishonest|honestly dishonestly
+honesty dishonesty|honor dishonor|honorable dishonorable|honorableness dishonorableness
+honorably dishonorably|hook unhook|hope despair|hopeful hopeless|hopefully hopelessly
+hopefulness hopelessness|hopeless hopeful|hopelessly hopefully|hopelessness hopefulness
+horizontal inclined vertical|horned hornless|hornless horned|hospitable inhospitable
+hospitableness inhospitableness|hospitably inhospitably|hospitality inhospitality|host parasite
+hostile amicable friendly|hot cold|hotness coldness|human nonhuman|humane inhumane
+humanely inhumanely|humaneness inhumaneness|humanize dehumanize|humble proud|humidify dehumidify
+humility conceit pride|humorless humorous|humorlessly humorously|humorous humorless
+humorously humorlessly|hungry thirsty|hurried unhurried|hurriedly unhurriedly|husband wife
+husbandly wifely|hydrate dehydrate|hydric mesic xeric|hydrogenate dehydrogenate
+hydrokinetic hydrostatic|hydrophilic hydrophobic|hydrophobic hydrophilic|hydrostatic hydrokinetic
+hydrous anhydrous|hygienically unhygienically|hypercalcemia hypocalcemia|hypercapnia hypocapnia
+hypercatalectic acatalectic catalectic|hyperglycemia hypoglycemia|hyperkalemia hypokalemia
+hypernatremia hyponatremia|hyperopia myopia|hyperparathyroidism hypoparathyroidism
+hyperpigmentation hypopigmentation|hyperpnea hypopnea|hypersomnia insomnia|hypertension hypotension
+hypertensive hypotensive normotensive|hyperthermia hypothermia|hyperthyroidism hypothyroidism
+hypertonia hypotonia|hypertonic hypotonic isotonic|hypertonicity hypotonicity|hypertonus hypotonus
+hypertrophied atrophied|hypervolemia hypovolemia|hypocalcemia hypercalcemia|hypocapnia hypercapnia
+hypoglycemia hyperglycemia|hypokalemia hyperkalemia|hyponatremia hypernatremia
+hypoparathyroidism hyperparathyroidism|hypopigmentation hyperpigmentation|hypopnea hyperpnea
+hypotension hypertension|hypotensive hypertensive normotensive|hypothermia hyperthermia
+hypothyroidism hyperthyroidism|hypotonia hypertonia|hypotonic hypertonic isotonic
+hypotonicity hypertonicity|hypotonus hypertonus|hypovolemia hypervolemia|identical fraternal
+identifiable unidentifiable|idiographic nomothetic|idle busy run work|igneous aqueous
+ignite extinguish|ignoble noble|ignore know notice|ill well|illegal legal|illegality legality
+illegibility legibility|illegible legible|illegibly legibly|illegitimacy legitimacy
+illegitimate legitimate|illegitimately legitimately|illiberality liberality|illicit licit
+illicitly licitly|illicitness licitness|illiteracy literacy|illiterate literate|illness wellness
+illogical logical|illogicality logicality|illogically logically|illogicalness logicalness
+imaginatively unimaginatively|imbalance balance|imitation formalism|imitative nonimitative
+immanent transeunt|immaterial material|immateriality materiality|immature mature
+immaturely maturely|immaturity maturity|immeasurable measurable|immeasurably measurably
+immediacy mediacy|immediate mediate|immersion emersion|immigrate emigrate|immiscible miscible
+immobile mobile|immobility mobility|immoderate moderate|immoderately moderately
+immoderation moderation|immodest modest|immodestly modestly|immodesty modesty|immoral moral
+immorality morality|immorally morally|immortal mortal|immortality mortality|immotility motility
+immovability movability|immovableness movableness|immunocompetence immunodeficiency
+immunocompetent immunodeficient|immunodeficiency immunocompetence|immunodeficient immunocompetent
+immutability mutability|immutable mutable|immutableness mutableness|impaired unimpaired
+impalpability palpability|impalpable palpable|impartial partial|impartiality partiality
+impassable passable|impatience patience|impatient patient|impatiently patiently
+impenetrability penetrability|impenetrable penetrable|impenitent penitent|impenitently penitently
+imperative beseeching|imperceptibility perceptibility|imperceptible perceptible
+imperceptibly perceptibly|imperfect perfect|imperfectibility perfectibility|imperfection perfection
+imperfectly perfectly|imperishable perishable|impermanence permanence|impermanent permanent
+impermeability permeability|impermeable permeable|impermissibility permissibility
+impermissible permissible|impermissibly permissibly|impersonal personal|impersonally personally
+impervious pervious|imperviousness perviousness|impiety piety|impious pious|implacable placable
+implausibility plausibility|implausible plausible|implicit explicit|implicitly explicitly
+implode explode|impolite polite|impolitely politely|impoliteness politeness|impolitic politic
+imponderable ponderable|import export|importance unimportance|important unimportant
+impossibility possibility|impossible possible|impossibly possibly|impotence potence
+impotency potency|impotent potent|impoverish enrich|impracticability practicability
+impracticableness practicableness|impractical practical|impracticality practicality
+imprecise precise|imprecisely precisely|impreciseness preciseness|imprecision precision
+impressionable unimpressionable|impressive unimpressive|impressively unimpressively
+improbability probability|improbable probable|improper proper|improperly properly
+improperness properness|impropriety propriety|improved unimproved|improvement decline
+improvidence providence|improvident provident|improvidently providently|imprudence prudence
+imprudent prudent|imprudently prudently|impure pure|impurity purity|inability ability
+inaccessibility accessibility|inaccessible accessible|inaccuracy accuracy|inaccurate accurate
+inaccurately accurately|inaction action|inactivate activate|inactivation activation|inactive active
+inactiveness activeness|inactivity activity|inadequacy adequacy|inadequate adequate
+inadequately adequately|inadmissibility admissibility|inadmissible admissible
+inadvertently advertently|inadvisability advisability|inadvisable advisable|inaesthetic aesthetic
+inalienable alienable|inanimate animate|inanimateness animateness|inapplicability applicability
+inappositeness appositeness|inappropriate appropriate|inappropriately appropriately
+inappropriateness appropriateness|inaptitude aptitude|inaptness aptness|inarticulate articulate
+inarticulately articulately|inattention attention|inattentive attentive
+inattentiveness attentiveness|inaudibility audibility|inaudible audible|inaudibly audibly
+inaugural exaugural|inauspicious auspicious|inauspiciously auspiciously
+inauspiciousness auspiciousness|inboard outboard|inbred outbred|incalculable calculable
+incapability capability|incapable capable|incapableness capableness|incapacity capacity
+incarnate disincarnate|incaution caution|incautious cautious|incautiously cautiously
+incentive disincentive|incidental basic|incivility civility|inclement clement
+inclination disinclination|inclined disinclined horizontal vertical|include exclude
+inclusion exclusion|inclusive exclusive|incognizance cognizance|incoherence coherence
+incoherent coherent|incoherently coherently|income outgo|incoming outgoing
+incommensurate commensurate|incommodious commodious|incommutable commutable|incomparable comparable
+incomparably comparably|incompatibility compatibility|incompatible compatible
+incompatibly compatibly|incompetence competence|incompetent competent|incompetently competently
+incomplete complete|incompleteness completeness|incomprehensibility comprehensibility
+incomprehensible comprehensible|incomprehension comprehension|incompressibility compressibility
+incompressible compressible|inconclusive conclusive|inconclusively conclusively
+inconclusiveness conclusiveness|incongruent congruent|incongruity congruity|incongruous congruous
+incongruousness congruousness|inconsequence consequence|inconsequentially consequentially
+inconsiderable considerable|inconsiderate considerate|inconsiderately considerately
+inconsideration consideration|inconsistency consistency|inconsistent consistent
+inconsistently consistently|inconsolable consolable|inconspicuous conspicuous
+inconspicuously conspicuously|inconspicuousness conspicuousness|inconstancy constancy
+inconstant constant|incontestable contestable|incontinent continent|inconvenience convenience
+inconvenient convenient|inconveniently conveniently|inconvertibility convertibility
+inconvertible convertible|incoordination coordination|incorporeal corporeal
+incorporeality corporeality|incorrect correct|incorrectly correctly|incorrectness correctness
+incorrigible corrigible|incorrupt corrupt|incorruptibility corruptibility|incorruptness corruptness
+increase decrease|increased decreased|increasing decreasing|incredibility credibility
+incredible credible|incredibly credibly|incredulous credulous|incredulously credulously
+increment decrement|inculpatory exculpatory|incurability curability|incurable curable
+incurableness curableness|incurious curious|indecency decency|indecent decent|indecently decently
+indecision decision|indecisive decisive|indecisively decisively|indecisiveness decisiveness
+indecorous decorous|indecorously decorously|indecorousness decorousness|indecorum decorum
+indefeasible defeasible|indefinite definite|indehiscent dehiscent|independent dependent
+indestructibility destructibility|indestructible destructible|indeterminable determinable
+indeterminate determinate|indicate contraindicate|indication contraindication
+indigestibility digestibility|indigestible digestible|indirect direct|indirectly directly
+indirectness directness|indiscernible discernible|indiscipline discipline|indiscreet discreet
+indiscreetly discreetly|indiscriminate discriminate|indispensability dispensability
+indispensable dispensable|indispensableness dispensableness|indispose dispose|indistinct distinct
+indistinctness distinctness|indistinguishable distinguishable|individual common
+individuality commonality|indivisible divisible|indoor outdoor|indoors outdoors|induced spontaneous
+inductive deductive|indulgent nonindulgent|industrial nonindustrial|inedible edible
+ineffective effective|ineffectively effectively|ineffectiveness effectiveness
+ineffectually effectually|inefficacious efficacious|inefficaciously efficaciously
+inefficacy efficacy|inefficiency efficiency|inefficient efficient|inefficiently efficiently
+inelastic elastic|inelasticity elasticity|inelegance elegance|inelegant elegant
+inelegantly elegantly|ineligibility eligibility|ineligible eligible|ineloquently eloquently
+inequality equality|inequitable equitable|inequitably equitably|inequity equity
+ineradicable eradicable|inerrancy errancy|inessential essential|inessentiality essentiality
+inevitable evitable|inexact exact|inexactly exactly|inexactness exactness|inexcusable excusable
+inexcusably excusably|inexhaustible exhaustible|inexpedience expedience|inexpediency expediency
+inexpedient expedient|inexpediently expediently|inexpensiveness expensiveness
+inexperience experience|inexperienced experienced|inexplicable explicable
+inexplicitness explicitness|inexpressible expressible|inexpressively expressively
+inextinguishable extinguishable|inextricable extricable|infallibility fallibility
+infallible fallible|infamy fame|infeasibility feasibility|infect disinfect|infectious noninfectious
+infelicitous felicitous|infelicitously felicitously|infelicity felicity|inferior superior
+inferiority superiority|infernal supernal|infertility fertility|infidelity fidelity
+infield outfield|infinite finite|infinitely finitely|infiniteness finiteness|inflate deflate
+inflation deflation disinflation|inflationary deflationary|inflected uninflected
+inflectional derivational|inflexibility flexibility|inflexible flexible|inflexibly flexibly
+inflow outflow|influential uninfluential|influx efflux|informal formal|informality formality
+informally formally|informative uninformative|informatively uninformatively|informed uninformed
+infra supra|infrequent frequent|infrequently frequently|ingenuous disingenuous
+ingenuousness disingenuousness|inglorious glorious|ingratitude gratitude|ingress egress
+inhabited uninhabited|inhale exhale|inharmonious harmonious|inheritable noninheritable
+inhibited uninhibited|inhibitor activator|inhospitable hospitable|inhospitableness hospitableness
+inhospitably hospitably|inhospitality hospitality|inhumane humane|inhumanely humanely
+inhumaneness humaneness|initiate uninitiate|injectable uninjectable|injudiciously judiciously
+injudiciousness judiciousness|injured uninjured|injustice justice|inland coastal|inner outer
+innocence guilt|innocent guilty|innocuous noxious|innumerate numerate|inoffensive offensive
+inoffensively offensively|inoperable operable|inoperative operative|inopportune opportune
+inopportunely opportunely|inopportuneness opportuneness|inorganic organic|inorganically organically
+inpatient outpatient|inquiring uninquiring|inquisitorial accusatorial
+insalubriousness salubriousness|insalubrity salubrity|insane sane|insanely sanely|insanity sanity
+insatiate satiate|insectivorous carnivorous herbivorous omnivorous|insecure secure
+insecurely securely|insecureness secureness|insecurity security|insensibility sensibility
+insensible sensible|insensitive sensitive|insensitively sensitively|insensitiveness sensitiveness
+insensitivity sensitivity|insentience sentience|insentient sentient|inseparably separably
+inshore offshore|inside outside|insignificance significance|insignificant significant
+insignificantly significantly|insincere sincere|insincerely sincerely|insincerity sincerity
+insolubility solubility|insoluble soluble|insolvency solvency|insolvent solvent
+insomnia hypersomnia|inspan outspan|inspiring uninspiring|instability stability
+institutional noninstitutional|institutionalized noninstitutionalized|instructive uninstructive
+instructively uninstructively|instrumental vocal|insubordinate subordinate
+insubordination subordination|insubstantial substantial|insubstantiality substantiality
+insufficiency sufficiency|insufficient sufficient|insufficiently sufficiently|insulator conductor
+insurability uninsurability|insured uninsured|insurmountable surmountable|intangibility tangibility
+intangible tangible|integrate differentiate disintegrate|integrated nonintegrated segregated
+integration segregation|integrative disintegrative|intellectual nonintellectual
+intelligence stupidity|intelligent unintelligent|intelligently unintelligently
+intelligibility unintelligibility|intelligible unintelligible|intelligibly unintelligibly
+intemperance temperance|intemperate temperate|intended unintended|intense mild
+intensifying moderating|intensive extensive|intentionally unintentionally
+intercontinental continental|interdepartmental intradepartmental|interest bore
+interested uninterested|interesting uninteresting|interestingly uninterestingly
+interestingness uninterestingness|interference noninterference|interior exterior
+intermediate terminal|internal external|internally externally|international national
+internationalism nationalism|interrogative declarative|interrogatory declaratory
+interspecies intraspecies|interstate intrastate|intervention nonintervention|intestate testate
+intolerable tolerable|intolerably tolerably|intolerance tolerance|intolerant tolerant
+intolerantly tolerantly|intoxicated sober|intracellular extracellular|intractability tractability
+intractable tractable|intradepartmental interdepartmental|intramural extramural
+intransitive transitive|intransitively transitively|intransitivity transitivity
+intraspecies interspecies|intrastate interstate|intrinsic extrinsic|intron exon
+introspective extrospective|introversion ambiversion extraversion
+introversive ambiversive extroversive|introvert extrovert
+intrusive extrusive protrusive unintrusive|inutility utility|invalid valid|invalidate validate
+invariability variability|invariable variable|invariableness variableness
+invasive confined noninvasive|inverse direct|invertebrate vertebrate|invest divest
+invigorating debilitating|inviolable violable|invisibility visibility|invisible visible
+invisibly visibly|inviting uninviting|involuntarily voluntarily|involuntary voluntary
+involved uninvolved|invulnerability vulnerability|invulnerable vulnerable|inward outward
+inwardly outwardly|inwardness outwardness|ionic nonionic|ionized nonionized
+ipsilateral contralateral|ironed unironed|irrational rational|irrationally rationally
+irreconcilable reconcilable|irreducible reducible|irregular regular|irregularity regularity
+irregularly regularly|irrelevance relevance|irrelevant relevant|irrelevantly relevantly
+irreligious religious|irremediable remediable|irremovable removable|irreparable reparable
+irreplaceable replaceable|irresistible resistible|irresolute resolute|irresolutely resolutely
+irresoluteness resoluteness|irresponsibility responsibility|irresponsible responsible
+irresponsibleness responsibleness|irresponsibly responsibly|irreverence reverence
+irreverent reverent|irreverently reverently|irreversibility reversibility|irreversible reversible
+irrevocable revocable|irritate soothe|isometric isotonic|isotonic hypertonic hypotonic isometric
+isotropic anisotropic|isotropy anisotropy|issue recall|jawed jawless|jawless jawed|join disjoin
+joint separate|joy sorrow|joyful sorrowful|joyfully joylessly|joyless joyous|joylessly joyfully
+joyous joyless|judgmental nonjudgmental|judiciously injudiciously|judiciousness injudiciousness
+juiceless juicy|juicy juiceless|junior senior|just unjust|justice injustice
+justifiably unjustifiably|justly unjustly|juvenile adult|katabatic anabatic
+katamorphism anamorphism|keep break lose|keyed keyless|keyless keyed|kinanesthesia kinesthesia
+kind unkind|kindly unkindly|kindness unkindness|kinesthesia kinanesthesia|king queen|knot unknot
+know ignore|knowable unknowable|knowingly unknowingly|known unknown|labeled unlabeled|laced unlaced
+laity clergy|lamented unlamented|landed landless|landless landed|larboard starboard|large small
+largeness smallness|lash unlash|last first|late early middle|lateness earliness|latter former
+laugh cry|laureled unlaureled|lawful unlawful|lawfully lawlessly unlawfully|lawfulness unlawfulness
+lawlessly lawfully|lax tense|laxative costive|layman clergyman|lead deficit|leaded unleaded
+leader follower|leading following|leafless leafy|leafy leafless|leaky tight|lean rich
+leanness fatness|least most|leave arrive|leavened unleavened|leeward windward|left center right
+legal illegal|legalise outlaw|legality illegality|legalize outlaw|legato staccato|legged legless
+legibility illegibility|legible illegible|legibly illegibly|legitimacy illegitimacy
+legitimate illegitimate|legitimately illegitimately|legless legged|lend borrow|lender borrower
+lengthen shorten|lengthwise crosswise|lentic lotic|leptorrhine catarrhine platyrrhine
+leptosporangiate eusporangiate|less more|lesser greater|let prevent|lethargic energetic|level raise
+levitation gravitation|levity gravity|levorotation dextrorotation|liability asset
+liberal conservative|liberality illiberality|liberator captor|libertarian necessitarian
+licit illicit|licitly illicitly|licitness illicitness|lidded lidless|lidless lidded|lie sit stand
+light dark heavy|lighted unlighted|lighten darken|lightly heavily|lightness darkness heaviness
+like dislike unlike|liked disliked|likelihood unlikelihood|likeliness unlikeliness|likely unlikely
+likeness unlikeness|liking dislike|limbed limbless|limbless limbed|limited unlimited
+lineal collateral|linear cubic nonlinear planar|linearly geometrically|lined unlined|linger rush
+linguistic nonlinguistic|lipless lipped|lipped lipless|liquid gaseous solid|listed unlisted
+literacy illiteracy|literal figurative|literalize spiritualize|literally figuratively
+literate illiterate|little big much|littleness bigness|livable unlivable|live dead recorded
+lively dull|liveried unliveried|living dead|loaded unloaded|loading unloading|loamless loamy
+loamy loamless|local express general national|location studio|lock unlock|lodge dislodge
+logical illogical|logicality illogicality|logically illogically|logicalness illogicalness
+long short|longness shortness|loose compact tight|loosen stiffen|looseness fixedness tightness
+loosening tightening|lose find keep profit win|loser achiever winner|losings winnings|loss gain
+lossless lossy|lossy lossless|lost found saved won|lotic lentic|loud soft|louden quieten
+loudly softly|loudness softness|lovable hateful|love hate|loved unloved|loving unloving|low high
+lowborn noble|lower raise|lowercase uppercase|lowered raised|lowland highland upland
+lowness highness|loyal disloyal|loyally disloyally|loyalty disloyalty|lubricated unlubricated
+luckily unluckily|lucky unlucky|lumper splitter|lyric dramatic|made unmade
+magnetic antimagnetic geographic nonmagnetic|magnetise demagnetise|magnetize demagnetize
+major minor|majority minority|majuscule minuscule|make break unmake|maladaptive adaptive
+maladjusted adjusted|maladroit adroit|maladroitly adroitly|malapropos apropos
+male androgynous female|maleficence beneficence|maleficent beneficent|maleness femaleness
+malevolence benevolence|malevolently benevolently|malfunction function|malfunctioning functioning
+malicious unmalicious|malign benign|malignancy benignancy|malignant benign|malignity benignity
+malleability unmalleability|malnourished nourished|malodorous fragrant|malted unmalted|man woman
+manage fail|manageable unmanageable|manageably unmanageably|manfully unmanfully|manly unmanly
+manned unmanned|manual automatic|many few|marginality centrality|marked unmarked|married unmarried
+masculine feminine neuter|masculinity femininity|mask unmask|masochist sadist|masochistic sadistic
+matched mismatched|mated unmated|material immaterial|materialise dematerialise
+materiality immateriality|materialize dematerialize|maternal paternal|matriarchal patriarchal
+mature immature|maturely immaturely|maturity immaturity|maxi midi mini|maximal minimal
+maximally minimally|maximise minimise|maximization minimization|maximize minimize|maximum minimum
+meager ample|meagerly amply|meaningful meaningless|meaningfulness meaninglessness
+meaningless meaningful|meaninglessness meaningfulness|measurable immeasurable
+measurably immeasurably|meatless meaty|meaty meatless|mechanical nonmechanical|mediacy immediacy
+mediate immediate|medical surgical|medulla cortex|melodious unmelodious|melodiously unmelodiously
+melted unmelted|member nonmember|membered memberless|memberless membered|memorably unmemorably
+mendacity veracity|mental physical|merciful merciless|mercifulness mercilessness|merciless merciful
+mercilessness mercifulness|merit demerit|merited unmerited|mesial distal|mesic hydric xeric
+mesomorphic ectomorphic endomorphic|metabolic ametabolic|metallic nonmetallic
+metamorphic nonmetamorphic|middle beginning early end late|midi maxi mini|migratory nonmigratory
+mild intense|militarise demilitarise|militarize demilitarize|military civilian unmilitary
+mind forget|mindful unmindful|mindfully unmindfully|mindfulness unmindfulness|mined unmined
+mini maxi midi|minimal maximal|minimally maximally|minimise maximise|minimization maximization
+minimize maximize|minimum maximum|minor major|minority majority|minus plus|minuscule majuscule
+misbehave behave|miscible immiscible|misconception conception|misconstruction construction
+mismatched matched|misogyny philogyny|miss attend have hit|mistrust trust|misused used
+mitigated unmitigated|mobile immobile stabile|mobilise demobilise|mobility immobility
+mobilization demobilization|mobilize demobilize|moderate immoderate|moderately immoderately
+moderating intensifying|moderation immoderation|modern nonmodern|modest immodest
+modestly immodestly|modesty immodesty|modifiable unmodifiable|modified unmodified
+modulated unmodulated|molar molecular|molecular molar|monaural binaural|monaurally binaurally
+monetization demonetization|moneyed moneyless|moneyless moneyed|monism pluralism
+monochromatic polychromatic|monoclinic triclinic|monoclinous diclinous
+monocotyledonous dicotyledonous|monoecious dioecious|monogamous polygamous|monolingual multilingual
+mononuclear binucleate trinucleate|monophonic polyphonic|monophony polyphony|monosemy polysemy
+monotheism polytheism|monotheistic polytheistic|monotonic nonmonotonic|monovalent polyvalent
+moonless moonlit|moonlit moonless|moral immoral|morality immorality|morally immorally
+more fewer less|mortal immortal|mortality immortality|most fewest least|mother father
+motility immotility|motion motionlessness|motionlessness motion|motivated unmotivated
+motorized unmotorized|movability immovability|movableness immovableness|move stay|moved unmoved
+moving nonmoving still unmoving|mown unmown|much little|multiculturalism nationalism
+multidimensional unidimensional|multiform uniform|multilateral unilateral
+multilaterally unilaterally|multilingual monolingual|multinucleate uninucleate
+multiparous uniparous|multiple single|multiply divide singly|multivalent bivalent univalent
+mushroom toadstool|musical unmusical|musically unmusically|mutability immutability
+mutable immutable|mutableness immutableness|muzzle unmuzzle|myelinated unmyelinated
+myopia hyperopia|mystify demystify|mythologize demythologize|nadir zenith|naive sophisticated
+naivete sophistication|narrow wide widen|narrowing widening|narrowly broadly|narrowness wideness
+nascent dying|nastiness niceness|nasty nice|national international local|nationalise denationalise
+nationalism internationalism multiculturalism|nationalization denationalization
+nationalize denationalize|native adopted foreign nonnative|nativeness foreignness
+natural artificial flat sharp supernatural unnatural|naturalize denaturalize
+naturally artificially unnaturally|naturalness unnaturalness|nay yea|nazify denazify|near far
+nearness farness|nearsighted farsighted|necessarily unnecessarily|necessary unnecessary
+necessitarian libertarian|necessitate obviate|necked neckless|neckless necked|negate affirm
+negative affirmative neutral positive|negativeness positiveness|negativity positivity
+negligent diligent|neighborliness unneighborliness|nephew niece|net gross|neurotic unneurotic
+neuter feminine masculine|neutral negative positive|never ever|new old worn|newness oldness
+nice nasty|niceness nastiness|nidicolous nidifugous|nidifugous nidicolous|niece nephew|night day
+nitrify denitrify|noble ignoble lowborn|nobleman noblewoman|noblewoman nobleman|nocturnal diurnal
+node antinode|noisily quietly|noisy quiet|nominal real|nominative oblique|nomothetic idiographic
+nonabsorbency absorbency|nonabsorbent absorbent|nonaddictive addictive|nonadhesive adhesive
+nonadsorbent adsorbent|nonalcoholic alcoholic|nonaligned aligned|nonalignment alignment
+nonarbitrable arbitrable|nonarbitrary arbitrary|nonarboreal arboreal|nonassociative associative
+nonastringent astringent|nonattendance attendance|nonbearing bearing|nonbeing being
+noncausative causative|noncellular cellular|noncitizen citizen|noncivilized civilized
+nonclassical classical|noncollapsible collapsible|noncolumned columned|noncombinative combinative
+noncombustible combustible|noncommercial commercial|noncommissioned commissioned
+noncompetitive competitive|noncompetitively competitively|noncompliance compliance
+noncomprehensive comprehensive|noncomprehensively comprehensively|nonconductive conductive
+nonconformism conformism|nonconformist conformist|nonconformity conformity|noncritical critical
+noncrucial crucial|noncrystalline crystalline|noncurrent current|noncyclic cyclic
+nondeductible deductible|nondevelopment development|nondisposable disposable|nondrinker drinker
+nondriver driver|nonechoic echoic|noneffervescent effervescent|nonequivalence equivalence
+nonexempt exempt|nonexistence existence|nonexistent existent|nonexploratory exploratory
+nonexplosive explosive|nonextensile extensile|nonfat fatty|nonfatal fatal|nonfictional fictional
+nonfinancial financial|nonfissile fissile|nonfissionable fissionable|nonfunctional functional
+nonharmonic harmonic|nonhierarchical hierarchical|nonhuman human|nonimitative imitative
+nonindulgent indulgent|nonindustrial industrial|noninfectious infectious|noninheritable inheritable
+noninstitutional institutional|noninstitutionalized institutionalized|nonintegrated integrated
+nonintellectual intellectual|noninterference interference|nonintervention intervention
+noninvasive invasive|nonionic ionic|nonionized ionized|nonjudgmental judgmental|nonlinear linear
+nonlinguistic linguistic|nonmagnetic magnetic|nonmechanical mechanical|nonmember member
+nonmetallic metallic|nonmetamorphic metamorphic|nonmigratory migratory|nonmodern modern
+nonmonotonic monotonic|nonmoving moving|nonnative native|nonobservance observance
+nonoperational operational|nonparticipation participation|nonparticulate particulate
+nonpartisan partisan|nonpasserine passerine|nonpayment payment|nonphotosynthetic photosynthetic
+nonpolitical political|nonporous porous|nonpregnant pregnant|nonprehensile prehensile
+nonprescription prescription|nonprofessional professional|nonproliferation proliferation
+nonproprietary proprietary|nonpsychoactive psychoactive|nonracial racial|nonradioactive radioactive
+nonrandom random|nonreciprocal reciprocal|nonreflective reflective|nonrepetitive repetitive
+nonrepresentational representational|nonrepresentative representative|nonresident resident
+nonresidential residential|nonreticulate reticulate|nonretractile retractile
+nonreturnable returnable|nonreversible reversible|nonrigid rigid|nonruminant ruminant
+nonsectarian sectarian|nonsignificant significant|nonslippery slippery|nonsmoker smoker
+nonspatial spatial|nonspeaking speaking|nonspecific specific|nonspherical spherical
+nonstandard standard|nonsteroidal steroidal|nonsubmersible submersible|nonsuppurative suppurative
+nonsurgical surgical|nonsyllabic syllabic|nontaxable taxable|nontechnical technical
+nonterritorial territorial|nonthermal thermal|nontoxic toxic|nontraditional traditional
+nontranslational translational|nonuniformity uniformity|nonunion union|nonviolent violent
+nonviolently violently|nonvolatile volatile|nonwashable washable|nonwoody woody|nonworker worker
+normal abnormal paranormal|normality abnormality|normotensive hypertensive hypotensive|north south
+northern southern|northernness southernness|nosed noseless|noseless nosed|notice ignore
+noticeable unnoticeable|noticed unnoticed|nourished malnourished|noxious innocuous
+nuclear conventional|numerate innumerate|numerical verbal|obedience disobedience
+obedient disobedient|obediently disobediently|obey disobey|obfuscate clarify|objective subjective
+objectively subjectively|oblate prolate|obligate facultative|obligated unobligated
+obligatorily optionally|obligatory optional|oblige disoblige
+oblique nominative parallel perpendicular|obscurity clarity prominence|observance nonobservance
+obstruct free|obstructed unobstructed|obtrusively unobtrusively|obtrusiveness unobtrusiveness
+obtuse acute|obtuseness acuteness|obverse reverse|obviate necessitate|obvious unobvious
+occidentalise orientalise|occidentalize orientalize|occupied unoccupied|odd even|odorize deodorize
+odorless odorous|odorous odorless|odourise deodourise|offence defence|offending unoffending
+offense defense|offensive defensive inoffensive|offensively defensively inoffensively
+official unofficial|officially unofficially|offshore inshore onshore|offside onside
+offstage onstage|often rarely|oiled unoiled|old new young|oldness newness youngness
+oleophilic oleophobic|oleophobic oleophilic|omnidirectional directional
+omnivorous carnivorous herbivorous insectivorous|onshore offshore|onside offside|onstage offstage
+onymous anonymous|opacity clarity transparency|opaque clear|open close closed shut|opening closing
+openness closeness|operable inoperable|operational nonoperational|operative inoperative
+opisthognathous prognathous|opportune inopportune|opportunely inopportunely
+opportuneness inopportuneness|opposable unopposable|opposed unopposed|opposite alternate
+optimism pessimism|optimist pessimist|optimistic pessimistic|optimistically pessimistically
+optional obligatory|optionally obligatorily|orad aborad|oral aboral anal|order disorder
+ordered disordered|orderliness disorderliness|orderly disorderly|ordinal cardinal
+ordinariness extraordinariness|ordinary extraordinary|organic functional inorganic
+organically inorganically|organise disorganise|organize disorganize
+organized disorganized unorganized|orient disorient|orientalise occidentalise
+orientalize occidentalize|oriented unoriented|orienting disorienting|original unoriginal
+originality unoriginality|orthodox unorthodox|orthodoxy unorthodoxy|orthotropous campylotropous
+ostentatious unostentatious|other same|otherworldliness worldliness|out safe|outbid underbid
+outboard inboard|outbred inbred|outdoor indoor|outdoors indoors|outer inner|outfield infield
+outflow inflow|outgo income|outgoing incoming|outlaw legalize|outpatient inpatient|outside inside
+outspan inspan|outward inward|outwardly inwardly|outwardness inwardness
+overachievement underachievement|overact underact|overbid underbid|overcharge undercharge
+overdress underdress|overestimate underestimate|overexpose underexpose|overgarment undergarment
+overhand underhand|overhead subsurface surface|overpay underpay|overshoot undershoot
+overspend underspend|overstate understate|overstatement understatement|overstock understock
+overt covert|overtly covertly|overvalue undervalue|oviparous ovoviviparous viviparous
+ovoviviparous oviparous viviparous|ovulation anovulation|owned unowned|oxidise deoxidise
+oxidize deoxidize|pack unpack|packaged unpackaged|paid unpaid|pain pleasure|painful painless
+painfully painlessly|painless painful|painlessly painfully|paintable unpaintable|painted unpainted
+palatability unpalatability|palatable unpalatable|palatably unpalatably|palingenesis cenogenesis
+palingenetic cenogenetic|palpability impalpability|palpable impalpable|paradigmatic syntagmatic
+parallel oblique perpendicular|parallelogram trapezium|paranormal normal|parasite host
+pardonable unpardonable|pardonably unpardonably|parent child|parental filial|parented unparented
+partial impartial|partiality impartiality|participation nonparticipation
+particular general universal|particularity generality|particulate nonparticulate
+partisan nonpartisan|partly wholly|pass fail|passable impassable|passerine nonpasserine
+passing failing running|passionate passionless|passionless passionate|passive active
+passively actively|past future present|pastness futurity presentness|paternal maternal
+patience impatience|patient impatient|patiently impatiently|patriarchal matriarchal
+patriotic unpatriotic|patriotically unpatriotically|patronise boycott|patronize boycott
+patronized unpatronized|patterned plain|paved unpaved|payment nonpayment|peace war
+peaceful unpeaceful|pedunculate sessile|penalty reward|penetrability impenetrability
+penetrable impenetrable|penitent impenitent|penitently impenitently|perceptibility imperceptibility
+perceptible imperceptible|perceptibly imperceptibly|perceptive unperceptive
+perceptiveness unperceptiveness|perennial annual biennial|perfect imperfect
+perfectibility imperfectibility|perfection imperfection|perfectly imperfectly|periapsis apoapsis
+perigee apogee|perihelion aphelion|perijove apojove|perilune apolune|perinatal postnatal prenatal
+periodic aperiodic|peripheral central|peripherally centrally|peripteral apteral
+periselene aposelene|perishable imperishable|peristalsis anastalsis|permanence impermanence
+permanent impermanent|permanently temporarily|permeability impermeability|permeable impermeable
+permissibility impermissibility|permissible impermissible|permissibly impermissibly
+permissive preventive unpermissive|permissiveness unpermissiveness|permit forbid
+perpendicular oblique parallel|perplexed unperplexed|persistent caducous|personal impersonal
+personalise depersonalise|personalize depersonalize|personally impersonally|persuade dissuade
+persuasion dissuasion|persuasive dissuasive|persuasiveness unpersuasiveness|pervious impervious
+perviousness imperviousness|pessimism optimism|pessimist optimist|pessimistic optimistic
+pessimistically optimistically|petalous apetalous|philogyny misogyny|phlegmy dry
+photosynthetic nonphotosynthetic|physical mental|pianissimo fortissimo|piano forte|piety impiety
+pigmentation depigmentation|pin unpin|pious impious|placable implacable|placental aplacental
+plain fancy patterned|plaintiff defendant|planar cubic linear|planned unplanned|planted unplanted
+plantigrade digitigrade|platyrrhine catarrhine leptorrhine|plausibility implausibility
+plausible implausible|playable unplayable|playful unplayful|pleasant unpleasant
+pleasantly unpleasantly|pleasantness unpleasantness|please displease|pleased displeased
+pleasing displeasing|pleasingness unpleasingness|pleasure pain|pleurocarp acrocarp
+pleurocarpous acrocarpous|plowed unplowed|plucked bowed|plural singular|pluralism monism|plus minus
+pointed pointless|pointedness unpointedness|pointless pointed|polar equatorial|polished unpolished
+polite impolite|politely impolitely|politeness impoliteness|politic impolitic
+political nonpolitical|polychromatic monochromatic|polygamous monogamous|polyphonic monophonic
+polyphony monophony|polyploid diploid haploid|polysemy monosemy|polytheism monotheism
+polytheistic monotheistic|polyvalent monovalent|ponderable imponderable|poor rich|popular unpopular
+popularity unpopularity|porosity solidity|porous nonporous|portable unportable|posed unposed
+positive negative neutral|positiveness negativeness|positivity negativity|possibility impossibility
+possible impossible|possibly impossibly|postdate predate|posterior anterior
+posteriority anteriority priority|postmeridian antemeridian|postmortem antemortem
+postnatal perinatal prenatal|postnuptial prenuptial|postprandial preprandial|postwar prewar
+potence impotence|potency impotency|potent impotent|potential actual|potted unpotted|poverty wealth
+power powerlessness|powered unpowered|powerful powerless|powerfulness powerlessness
+powerless powerful|powerlessness power powerfulness|practicability impracticability
+practicableness impracticableness|practical impractical|practicality impracticality
+praise criticize|precede follow succeed|precedented unprecedented|precedentedly unprecedentedly
+preceding succeeding|precise imprecise|precisely imprecisely|preciseness impreciseness
+precision imprecision|precocial altricial|precocious retarded|predate postdate
+predicative attributive|predictability unpredictability|predictable unpredictable|prefix suffix
+pregnant nonpregnant|prehensile nonprehensile|prejudiced unprejudiced|premeditated unpremeditated
+prenatal perinatal postnatal|prenuptial postnuptial|preparation resolution|prepared unprepared
+preprandial postprandial|prescription nonprescription|prescriptive descriptive|presence absence
+present absent future past|presentness futurity pastness|preserved destroyed fresh
+presidential unpresidential|pressurise depressurise|pressurize depressurize
+pretentious unpretentious|pretentiously unpretentiously|pretentiousness unpretentiousness
+prevent let|preventable unpreventable|preventive permissive|prewar postwar|pride humility
+priestly unpriestly|primarily secondarily|primary secondary|principled unprincipled
+printable unprintable|priority posteriority|private public|privately publicly
+privileged underprivileged|pro anti con|proactive retroactive|probability improbability
+probable improbable|procaryotic eucaryotic|processed unprocessed|productive unproductive
+productively unproductively|productiveness unproductiveness|profane sacred
+professional amateur nonprofessional unprofessional|profit lose|profitability unprofitability
+profitable unprofitable|profitableness unprofitableness|profitably unprofitably
+profound superficial|profundity superficiality|prognathous opisthognathous|progress regress
+progressive regressive|prokaryote eukaryote|prokaryotic eukaryotic|prolate oblate
+proliferation nonproliferation|prolix concise|prominence obscurity|promote demote
+promotion demotion|pronation supination|pronounceable unpronounceable|proper improper
+properly improperly|properness improperness|prophetic unprophetic|propitious unpropitious
+propitiously unpropitiously|propitiousness unpropitiousness|proportion disproportion
+proportionate disproportionate|proportionately disproportionately|proprietary nonproprietary
+propriety impropriety|prosecute defend|prosecution defense|prospective retrospective
+protected unprotected|protective unprotective|protrusive intrusive|proud humble|prove disprove
+proved unproved|providence improvidence|provident improvident|providently improvidently
+provincial cosmopolitan|provocative unprovocative|proximal distal|proximate ultimate
+prudence imprudence|prudent imprudent|prudently imprudently|psychoactive nonpsychoactive
+public private|publicized suppressed|publicly privately|publishable unpublishable
+published unpublished|pull push|punctual unpunctual|punctuality tardiness|puncturable punctureless
+punctureless puncturable|punished unpunished|punitive rehabilitative|pure impure|purebred crossbred
+purge rehabilitate|purifying adulterating|purity impurity|purposeful purposeless
+purposefulness purposelessness|purposeless purposeful|purposelessness purposefulness|push pull
+pyretic antipyretic|quadruped biped|quadrupedal bipedal|qualified unqualified|qualify disqualify
+qualitative quantitative|quantitative accentual qualitative syllabic|queen king|question answer
+questionable unquestionable|quickly slowly|quiet active noisy unquiet|quieten louden
+quietly noisily unquietly|quotable unquotable|racial nonracial|radical cauline
+radioactive nonradioactive|radiolucent radiopaque|radiopaque radiolucent|raise level lower
+raised lowered|random nonrandom|rarely often|rational irrational|rationally irrationally
+ratite carinate|ravel unravel|raw cooked|reactive unreactive|ready unready|real nominal unreal
+realistic unrealistic|realistically unrealistically|reality unreality|rear front head
+reasonable unreasonable|reasonably unreasonably|reassure worry|reassuring unreassuring|recall issue
+recede advance|receptive unreceptive|receptor effector|recessive dominant|reciprocal nonreciprocal
+recognizably unrecognizably|reconcilable irreconcilable|reconstructed unreconstructed|record erase
+recorded live|recoverable unrecoverable|recto verso|recuperate deteriorate|reduce gain
+reducible irreducible|refined unrefined|reflected unreflected|reflective nonreflective|refrain act
+refresh tire|refuse accept|regenerate unregenerate|registered unregistered|regress progress
+regressive progressive|regretful unregretful|regular irregular|regularity irregularity
+regularly irregularly|regulate deregulate|regulated unregulated|rehabilitate purge
+rehabilitative punitive|reject accept admit|rejection acceptance|rejective acceptive|rejuvenate age
+related unrelated|relatedness unrelatedness|relative absolute|relax tense|relaxed tense
+relevance irrelevance|relevant irrelevant|relevantly irrelevantly|reliability unreliability
+reliable unreliable|reliableness unreliableness|reliably unreliably|religious irreligious secular
+remarkably unremarkably|remediable irremediable|remember forget|removable irremovable
+renewable unrenewable|rentable unrentable|repair break|reparable irreparable|repatriate expatriate
+repeatable unrepeatable|repel attract|repentant unrepentant|repentantly unrepentantly
+repetitive nonrepetitive|replaceable irreplaceable|reportable unreportable|reported unreported
+representational nonrepresentational|representative nonrepresentative|reprobate approbate
+reproducible unreproducible|repulsion attraction|repulsive attractive|reputability disreputability
+reputable disreputable|reputably disreputably|repute disrepute|requested unrequested
+requisition derequisition|resentful unresentful|reserved unreserved|resident nonresident
+residential nonresidential|resist surrender|resistible irresistible|resolute irresolute
+resolutely irresolutely|resoluteness irresoluteness|resolution preparation|respect disrespect
+respectability unrespectability|respectable unrespectable|respectful disrespectful
+respectfully disrespectfully|responsibility irresponsibility|responsible irresponsible
+responsibleness irresponsibleness|responsibly irresponsibly|responsive unresponsive
+responsiveness unresponsiveness|rested tired|restful restless|restless restful
+restrained unrestrained|restraint unrestraint|restrict derestrict|restricted unrestricted
+restrictive unrestrictive|retail wholesale|retarded precocious|retentive unretentive
+reticulate nonreticulate|retractile nonretractile|retreat advance|retroactive proactive
+retrograde anterograde direct|retrorse antrorse|retrospective prospective|returnable nonreturnable
+revealing concealing|reverberant unreverberant|reverence irreverence|reverent irreverent
+reverently irreverently|reversal affirmation|reverse forward obverse|reversibility irreversibility
+reversible irreversible nonreversible|revived unrevived|revocable irrevocable
+revolutionary counterrevolutionary|reward penalty|rewarding unrewarding|rhetorical unrhetorical
+rhymed unrhymed|rhythmical unrhythmical|ribbed ribless|ribless ribbed|rich lean poor|ride walk
+rifled unrifled|rigged unrigged|right center left wrong wrongly|righteous unrighteous
+righteously unrighteously|righteousness unrighteousness|rightfulness wrongfulness
+rightness wrongness|rigid nonrigid|rimless rimmed|rimmed rimless|ripe green|ripeness greenness
+rise fall set|rising falling|robust frail|romantically unromantically|romanticist classicist
+roofed roofless|roofless roofed|rotor stator|rough smooth|roughen smooth|roughness smoothness
+round square|rounded angular|roundness angularity|rugged delicate|ruminant nonruminant|run idle
+running passing standing|rural urban|rush delay linger|rusted rustless|rusticity urbanity
+rustless rusted|sacred profane|sad glad|sadden gladden|saddle unsaddle|saddled unsaddled
+sadist masochist|sadistic masochistic|sadly happily|sadness happiness|safe dangerous out
+safeness dangerousness|safety danger|salable unsalable|salaried freelance|salinate desalinate
+salty fresh|salubriousness insalubriousness|salubrity insalubrity|same different other
+sameness difference|sane insane|sanely insanely|sanitariness unsanitariness|sanitary unsanitary
+sanity insanity|saponified unsaponified|sarcastic unsarcastic|satiate insatiate
+satisfaction dissatisfaction|satisfactorily unsatisfactorily|satisfactoriness unsatisfactoriness
+satisfactory unsatisfactory|satisfy dissatisfy|saturated unsaturated|saved lost|savory unsavory
+scalable unscalable|scarce abundant|scarcity abundance|scented scentless|scentless scented
+scheduled unscheduled|scholarly unscholarly|scientific unscientific|scramble unscramble
+screw unscrew|scripted unscripted|scrupulous unscrupulous|scrupulousness unscrupulousness
+seal unseal|sealed unsealed|seamanlike unseamanlike|seamed seamless|seamless seamed
+seasonable unseasonable|seasonableness unseasonableness|seasonably unseasonably|seasoned unseasoned
+seated standing|seaworthy unseaworthy|second first|secondarily primarily|secondary primary
+sectarian nonsectarian|secular religious|secure insecure|securely insecurely
+secureness insecureness|security insecurity|sedate stimulate|seductive unseductive|seeded unseeded
+seedless seedy|seedy seedless|seemliness unseemliness|segregate desegregate|segregated integrated
+segregation integration|selected unselected|selfish unselfish|selfishly unselfishly
+selfishness unselfishness|sell buy|senior junior|sensational unsensational
+sensibility insensibility|sensible insensible|sensitise desensitise|sensitive insensitive
+sensitively insensitively|sensitiveness insensitiveness|sensitivity insensitivity
+sensitize desensitize|sensitizing desensitizing|sensory extrasensory|sent unsent
+sentience insentience|sentient insentient|sentimentally unsentimentally|separably inseparably
+separate joint|separation union|septic antiseptic|serious frivolous|seriousness frivolity
+service disservice|serviceable unserviceable|serviceman civilian|servile unservile
+sessile pedunculate vagile|set rise|settled unsettled|sexual asexual|sexy unsexy|shaded unshaded
+shallow deep|shallowness deepness|shapely unshapely|shared unshared|sharp dull flat natural
+sharpen dull flatten soften|sharpness dullness softness|shaven unshaven|sheared unsheared
+sheathe unsheathe|sheathed unsheathed|shelled unshelled|shockable unshockable|shod unshod
+short long tall|shorten lengthen|shortness longness tallness|shout whisper|show hide|shrink stretch
+shrinkable unshrinkable|shut open|shuttered unshuttered|side bottom top|sidereal civil
+sighted blind|signed unsigned|significance insignificance|significant insignificant nonsignificant
+significantly insignificantly|silence sound|silenced unsilenced|similar dissimilar
+similarity dissimilarity|similitude dissimilitude|simple complex compound|simplicity complexity
+simplify complicate|sincere insincere|sincerely insincerely|sincerity insincerity
+single double multiple|singly multiply|singular plural|sinistral dextral|sink float source
+sinkable unsinkable|sister brother|sisterly brotherly|sit lie stand|sitter stander|sized unsized
+skew align|skilled unskilled|skillfulness unskillfulness|skinless skinned|skinned skinless
+sleep wake|sleepiness wakefulness|sleeping waking|sleeved sleeveless|sleeveless sleeved
+slippery nonslippery|slow fast|slowly quickly|small big large|smallness largeness|smart stupid
+smilingly unsmilingly|smokeless smoky|smoker nonsmoker|smoky smokeless|smooth rough roughen
+smoothness roughness|snarl unsnarl|sober intoxicated|soberness drunkenness
+sociability unsociability|sociable unsociable|sociably unsociably|social unsocial
+socialism capitalism|socialistic capitalistic|soft hard hardened loud|softball hardball
+soften harden sharpen|softhearted hardhearted|softly loudly|softness hardness loudness sharpness
+software hardware|sold unsold|soled soleless|soleless soled|solid gaseous hollow liquid
+solidity hollowness porosity|solubility insolubility|soluble insoluble|solvability unsolvability
+solved unsolved|solvency insolvency|solvent insolvent|some all|son daughter
+sonic subsonic supersonic|soothe irritate|sophisticated naive|sophistication naivete|sorrow joy
+sorrowful joyful|sound silence unsound|soundness unsoundness|sour sweet sweeten|source sink
+soured unsoured|south north|southern northern|southernness northernness|spaced unspaced
+sparkling still|spatial nonspatial|speaking nonspeaking|specialise diversify|specialist generalist
+specialize diversify|specialized unspecialized|specific general nonspecific|specifically generally
+specified unspecified|specify generalize|spell unspell|spherical nonspherical|spineless spinous
+spinous spineless|spirited spiritless|spiritless spirited|spiritualize literalize|splitter lumper
+spoken written|spontaneous induced|sporadic continual|sportingly unsportingly|spread gather
+spuriousness genuineness|square round|stabile mobile|stabilisation destabilisation
+stabilise destabilise|stability instability|stabilization destabilization
+stabilize destabilise destabilize|stable unstable|stableness unstableness|staccato legato
+staged unstaged|stained unstained|stale fresh|staleness freshness|stalinize destalinize
+stand lie sit yield|standard nonstandard|stander sitter|standing running seated|staple unstaple
+starboard larboard|starchless starchy|starchy starchless|starless starry|starry starless
+start finish stop|starve feed|statesmanlike unstatesmanlike|stative active|stator rotor
+stay change depart move|steadily unsteadily|steadiness unsteadiness|steady unsteady|steep gradual
+stemless stemmed|stemmed stemless|sterile fertile|steroidal nonsteroidal|stiffen loosen
+stifle stimulate|stigmatism astigmatism|still moving sparkling|stimulate sedate stifle
+stimulating unstimulating|stimulative depressant|stinginess generosity|stingy generous
+stomatal astomatal|stomatous astomatous|stop start|stoppable unstoppable|stormy calm
+stoutheartedness faintheartedness|straight crooked curly curved|straighten bend
+straightness crookedness curliness|strain unstrain|strange familiar|stranger acquaintance
+strap unstrap|stratified unstratified|strength weakness|strengthen weaken|strengthening weakening
+stressed unstressed|stretch shrink|string unstring|strong weak|strongly weakly
+structured unstructured|stubborn docile|stuck unstuck|studied unstudied|studio location
+stuff unstuff|stupid smart|stupidity intelligence|styleless stylish|stylish styleless
+subartesian artesian|subhuman superhuman|subjacent superjacent|subjective objective
+subjectively objectively|submersible nonsubmersible|submissive domineering
+subordinate dominant insubordinate|subordinating coordinating|subordination insubordination
+subscript adscript superscript|subsequent antecedent|subsonic sonic supersonic
+substantial insubstantial|substantiality insubstantiality|substantive adjective
+subsurface overhead surface|subtract add|subtraction addition|subtractive additive
+succeed fail precede|succeeding preceding|success failure|successful unsuccessful
+successfully unsuccessfully|succumb survive|sudden gradual|suffer enjoy|sufficiency insufficiency
+sufficient insufficient|sufficiently insufficiently|suffix prefix|sugarless sugary|sugary sugarless
+suitability unsuitability|suitableness unsuitableness|suitably unsuitably|summerize winterize
+summery autumnal vernal wintry|sunrise sunset|sunset sunrise|superficial profound
+superficiality profundity|superhuman subhuman|superior inferior|superiority inferiority
+superjacent subjacent|supernal infernal|supernatural natural|superscript adscript subscript
+supersonic sonic subsonic|supervised unsupervised|supination pronation|supply demand
+supported unsupported|supportive unsupportive|suppressed publicized|suppurative nonsuppurative
+supra infra|sure unsure|surface overhead subsurface|surgical medical nonsurgical
+surmountable insurmountable|surprised unsurprised|surprising unsurprising|surrender resist
+survive succumb|susceptibility unsusceptibility|susceptible unsusceptible|suspected unsuspected
+sweet dry sour|sweeten sour|swept unswept|sworn unsworn|syllabic accentual nonsyllabic quantitative
+symmetrical asymmetrical|symmetrically asymmetrically|symmetry asymmetry|sympathetic unsympathetic
+sympathetically unsympathetically|sympatric allopatric|sympatry allopatry|syncarpous apocarpous
+syncategorem categorem|syncategorematic categorematic|syncategoreme categoreme
+synchronic diachronic|synchronise desynchronise|synchronism asynchronism
+synchronization desynchronization|synchronize desynchronize|synchronizing desynchronizing
+synchronous asynchronous|synclinal anticlinal|syndetic asyndetic|synergist antagonist
+synergistic antagonistic|synonym antonym|synonymous antonymous|syntagmatic paradigmatic
+synthesis analysis|synthesize analyze|synthetic analytic|systematic unsystematic
+systematically unsystematically|taciturn voluble|tactful tactless|tactfully tactlessly
+tactfulness tactlessness|tactless tactful|tactlessly tactfully|tactlessness tactfulness|tail head
+take give|talented untalented|tall short|tallness shortness|tame wild|tameness wildness
+tangibility intangibility|tangible intangible|tangled untangled|tanned untanned|tapped untapped
+tardiness punctuality|tasteful tasteless|tastefully tastelessly|tastefulness tastelessness
+tasteless tasteful tasty|tastelessly tastefully|tastelessness tastefulness|tasty tasteless
+taxable nontaxable|tearful tearless|tearless tearful|technical nontechnical|technophile technophobe
+technophobe technophile|temperance intemperance|temperate intemperate|tempered untempered
+temporarily permanently|tender tough|tense lax relax relaxed|terminal intermediate
+terrestrial amphibious aquatic|territorial extraterritorial nonterritorial|terseness verboseness
+testate intestate|theatrical untheatrical|theism atheism|thematic unthematic
+theoretical applied empirical|theoretically empirically|there here|thereness hereness
+thermal nonthermal|thermoplastic thermosetting|thermosetting thermoplastic|thick thin|thicken thin
+thickly thinly|thickness thinness|thin fat full thick thicken|thinkable unthinkable|thinly thickly
+thinness thickness|thirsty hungry|thoughtful thoughtless|thoughtfully thoughtlessly
+thoughtfulness thoughtlessness unthoughtfulness|thoughtless thoughtful|thoughtlessly thoughtfully
+thoughtlessness thoughtfulness|thrifty wasteful|tide ebb|tidiness untidiness|tidy untidy|tie untie
+tied untied|tight leaky loose|tightening loosening|tightness looseness|timbered untimbered
+timeliness untimeliness|timid bold brave|timidity boldness|tipped untipped|tire refresh
+tired rested|toadstool mushroom|toed toeless|toeless toed|tolerable intolerable
+tolerably intolerably|tolerance intolerance|tolerant intolerant|tolerantly intolerantly
+tonal atonal|tonality atonality|toned toneless|toneless toned|tongued tongueless|tongueless tongued
+tonic atonic|tonicity atonicity|toothed toothless|toothless toothed|top bottom side|topless topped
+topped topless|touched untouched|tough tender|toxic nontoxic|traceable untraceable
+tracked trackless|trackless tracked|tractability intractability|tractable intractable
+traditional nontraditional|tragedy comedy|trained untrained|tramontane cismontane
+transeunt immanent|transitive intransitive|transitively intransitively|transitivity intransitivity
+transitivize detransitivize|translatable untranslatable|translational nontranslational
+transparency opacity|trapezium parallelogram|traveled untraveled|treated untreated
+tribalisation detribalisation|tribalization detribalization|tributary distributary
+triclinic monoclinic|trimmed untrimmed|trinucleate binucleate mononuclear|troubled untroubled
+true false|trust distrust mistrust|trustful distrustful|trustfully distrustfully
+trustiness untrustiness|trustworthiness untrustworthiness|trustworthy untrustworthy
+truth falsehood falsity|truthful untruthful|truthfully untruthfully|truthfulness untruthfulness
+tubed tubeless|tubeless tubed|tucked untucked|tune untune|tuneful tuneless|tuneless tuneful
+turned unturned|twine untwine|twist untwist|type antitype|typical atypical|typicality atypicality
+typically atypically|uglify beautify|ugliness beauty|ugly beautiful|ultimate proximate|unable able
+unabridged abridged|unabused abused|unacceptability acceptability|unacceptable acceptable
+unacceptably acceptably|unaccommodating accommodating|unaccompanied accompanied
+unacknowledged acknowledged|unacquisitive acquisitive|unactable actable|unadaptability adaptability
+unadaptable adaptable|unaddicted addicted|unaddressed addressed|unadjusted adjusted
+unadoptable adoptable|unadorned adorned|unadventurous adventurous|unaffected affected
+unaffectedness affectedness|unaffixed affixed|unafraid afraid|unaggressive aggressive
+unagitated agitated|unairworthy airworthy|unalarming alarming|unalert alert|unalike alike
+unalterability alterability|unalterable alterable|unaltered altered|unambiguity ambiguity
+unambiguous ambiguous|unambiguously ambiguously|unambitious ambitious|unambitiously ambitiously
+unamended amended|unanalyzed analyzed|unangry angry|unanimated animated|unapologetic apologetic
+unappealable appealable|unappealing appealing|unappealingly appealingly|unappendaged appendaged
+unappetizing appetizing|unappetizingness appetizingness|unappreciatively appreciatively
+unapproachability approachability|unapproachable approachable|unargumentative argumentative
+unarmed armed|unarmored armored|unarticulated articulated|unashamed ashamed|unashamedly ashamedly
+unassertive assertive|unassertively assertively|unassigned assigned|unassisted assisted
+unattached attached|unattractive attractive|unattractively attractively
+unattractiveness attractiveness|unattributable attributable|unauthorized authorized
+unavailability availability|unavailable available|unavenged avenged|unawakened awakened
+unaware aware|unawed awed|unbalance balance|unbalanced balanced|unbalconied balconied
+unbanded banded|unbaptized baptized|unbar bar|unbarreled barreled|unbecomingness becomingness
+unbelief belief|unbelievably believably|unbelievingly believingly|unbelt belt|unbelted belted
+unbend bend|unbeneficed beneficed|unbind bind|unblemished blemished|unblended blended|unblock block
+unbodied bodied|unbolt bolt|unbordered bordered|unborn born|unbound bound|unbox box|unbraid braid
+unbrainwashed brainwashed|unbranded branded|unbreakable breakable|unbreakableness breakableness
+unbridgeable bridgeable|unbridle bridle|unbroken broken|unbuckle buckle|unburden burden
+unburdened burdened|unburied buried|unbutton button|unbuttoned buttoned|uncamphorated camphorated
+uncarpeted carpeted|uncarved carved|uncastrated castrated|uncaulked caulked|uncensored censored
+unceremoniously ceremoniously|unceremoniousness ceremoniousness|uncertain certain
+uncertainty certainty|uncertified certified|unchain chain|unchangeable changeable|unchanged changed
+uncharacteristic characteristic|uncharacteristically characteristically|uncharged charged
+uncharitable charitable|unchartered chartered|unchaste chaste|uncheerfulness cheerfulness
+unchivalrously chivalrously|unchristian christian|uncivil civil|uncivilly civilly|unclasp clasp
+unclassified classified|uncle aunt|unclean clean|uncleanliness cleanliness|unclear clear
+uncleared cleared|unclearness clearness|unclip clip|unclog clog|unclothed clothed|unclutter clutter
+uncoated coated|uncoil coil|uncoiled coiled|uncollected collected|uncolored colored|uncombed combed
+uncombined combined|uncomfortable comfortable|uncomfortably comfortably|uncommitted committed
+uncommon common|uncommonness commonness|uncommunicative communicative
+uncommunicativeness communicativeness|uncompartmented compartmented|uncompassionate compassionate
+uncomplaining complaining|uncomplainingly complainingly|uncomplimentary complimentary
+uncompromising compromising|unconcealed concealed|unconcern concern|unconcerned concerned
+unconditional conditional|unconditionally conditionally|unconditioned conditioned
+unconfined confined|unconfirmed confirmed|uncongenial congenial|uncongeniality congeniality
+unconnected connected|unconnectedness connectedness|unconquerable conquerable
+unconscientious conscientious|unconscientiousness conscientiousness|unconscious conscious
+unconsciously consciously|unconsciousness consciousness|unconstipated constipated
+unconstitutional constitutional|unconstitutionally constitutionally|unconstricted constricted
+unconsummated consummated|uncontaminated contaminated|uncontested contested|uncontrolled controlled
+uncontroversial controversial|uncontroversially controversially|unconventional conventional
+unconventionality conventionality|unconventionally conventionally|unconvinced convinced
+unconvincing convincing|unconvincingly convincingly|uncooperative cooperative|uncork cork
+uncorrected corrected|uncouple couple|uncousinly cousinly|uncover cover|uncrannied crannied
+uncrate crate|uncreative creative|uncreativeness creativeness|uncritical critical
+uncritically critically|uncross cross|uncrossed crossed|uncrowded crowded|uncrowned crowned
+uncrystallized crystallized|uncultivated cultivated|uncut cut|undamaged damaged|undatable datable
+undeceive deceive|undeciphered deciphered|undeclared declared|undedicated dedicated
+undefeated defeated|undefined defined|undelineated delineated|undemanding demanding
+undemocratic democratic|undemocratically democratically|undemonstrative demonstrative
+undeniable deniable|undependability dependability|undependable dependable
+undependableness dependableness|undependably dependably|underachievement overachievement
+underact overact|underbid outbid overbid|undercharge overcharge|underdress overdress
+underestimate overestimate|underexpose overexpose|undergarment overgarment|underhand overhand
+underived derived|underpay overpay|underprivileged privileged|undershoot overshoot
+underspend overspend|understate overstate|understatement overstatement|understock overstock
+understood ununderstood|undervalue overvalue|undescriptive descriptive|undeservedly deservedly
+undesigned designed|undesirability desirability|undesirable desirable|undesirous desirous
+undetected detected|undetermined determined|undeveloped developed|undifferentiated differentiated
+undignified dignified|undiluted diluted|undimmed dimmed|undiplomatic diplomatic
+undiplomatically diplomatically|undiscerning discerning|undiscriminating discriminating
+undiversified diversified|undock dock|undocumented documented|undomestic domestic|undrained drained
+undramatic dramatic|undramatically dramatically|undress dress|undrinkable drinkable|undue due
+undynamic dynamic|uneager eager|unearned earned|uneasy easy|unedifying edifying|uneducated educated
+unemotional emotional|unemotionality emotionality|unemotionally emotionally|unemployable employable
+unemployed employed|unemployment employment|unenclosed enclosed|unencumbered encumbered
+unendowed endowed|unenforceable enforceable|unenforced enforced|unenlightened enlightened
+unenlightening enlightening|unenlightenment enlightenment|unenlivened enlivened
+unenterprising enterprising|unenthusiastic enthusiastic|unenthusiastically enthusiastically
+unequal equal|unequally equally|unequipped equipped|unequivocal equivocal
+unequivocalness equivocalness|unerect erect|unestablished established|unethical ethical
+unethically ethically|uneven even|unevenly evenly|unevenness evenness|uneventful eventful
+unexchangeability exchangeability|unexchangeable exchangeable|unexcitable excitable
+unexcited excited|unexciting exciting|unexcitingly excitingly|unexhausted exhausted
+unexpansive expansive|unexpected expected|unexpectedness expectedness|unexpendable expendable
+unexpired expired|unexploited exploited|unexportable exportable|unextended extended
+unfaceted faceted|unfair fair|unfairly fairly|unfairness fairness|unfaithful faithful
+unfaithfully faithfully|unfaithfulness faithfulness|unfamiliar familiar|unfamiliarity familiarity
+unfashionable fashionable|unfashionably fashionably|unfasten fasten|unfastened fastened
+unfastidious fastidious|unfathomable fathomable|unfavorable favorable|unfavorableness favorableness
+unfavorably favorably|unfavourableness favourableness|unfeathered feathered|unfeelingly feelingly
+unfilled filled|unfinished finished|unfit fit|unfitness fitness|unfixed fixed
+unflattering flattering|unfledged fledged|unfocused focused|unfold fold|unforgettable forgettable
+unforgivably forgivably|unforgiving forgiving|unforgivingly forgivingly|unformed formed
+unfortunate fortunate|unfortunately fortunately|unframed framed|unfree free|unfreeze freeze
+unfretted fretted|unfriendliness friendliness|unfriendly friendly|unfrozen frozen
+unfruitful fruitful|unfueled fueled|unfunded funded|unfurnished furnished|unfurrowed furrowed
+ungathered gathered|ungeared geared|ungenerous generous|unglazed glazed|ungodliness godliness
+ungracefully gracefully|ungracious gracious|ungraciously graciously|ungraciousness graciousness
+ungrammatical grammatical|ungrammatically grammatically|ungrateful grateful|ungratefully gratefully
+ungregarious gregarious|ungroomed groomed|ungrudgingly grudgingly|unguiculate ungulate
+unguided guided|ungulate unguiculate|ungusseted gusseted|unhappily happily|unhappiness happiness
+unhappy happy|unharness harness|unheaded headed|unhealthful healthful|unhealthfulness healthfulness
+unhealthy healthy|unhelpful helpful|unhelpfully helpfully|unhesitatingly hesitantly|unhitch hitch
+unholiness holiness|unholy holy|unhook hook|unhurried hurried|unhurriedly hurriedly
+unhygienically hygienically|unicameral bicameral|unidentifiable identifiable
+unidimensional multidimensional|unidirectional bidirectional|uniform multiform
+uniformity nonuniformity|unify disunify|unilateral multilateral|unilaterally multilaterally
+unimaginatively imaginatively|unimodal bimodal|unimpaired impaired|unimportance importance
+unimportant important|unimpressionable impressionable|unimpressive impressive
+unimpressively impressively|unimproved improved|uninflected inflected|uninfluential influential
+uninformative informative|uninformatively informatively|uninformed informed|uninhabited inhabited
+uninhibited inhibited|uninitiate initiate|uninjectable injectable|uninjured injured
+uninquiring inquiring|uninspiring inspiring|uninstructive instructive|uninstructively instructively
+uninsurability insurability|uninsured insured|unintelligent intelligent
+unintelligently intelligently|unintelligibility intelligibility|unintelligible intelligible
+unintelligibly intelligibly|unintended intended|unintentionally intentionally
+uninterested interested|uninteresting interesting|uninterestingly interestingly
+uninterestingness interestingness|unintrusive intrusive|uninucleate multinucleate
+uninviting inviting|uninvolved involved|union disunion nonunion separation|uniparous multiparous
+unipolar bipolar|unironed ironed|unitary federal|unite divide|united divided
+univalent bivalent multivalent|univalve bivalve|universal particular|unjust just
+unjustifiably justifiably|unjustly justly|unkind kind|unkindly kindly|unkindness kindness
+unknot knot|unknowable knowable|unknowingly knowingly|unknown known|unlabeled labeled|unlaced laced
+unlamented lamented|unlash lash|unlaureled laureled|unlawful lawful|unlawfully lawfully
+unlawfulness lawfulness|unleaded leaded|unleavened leavened|unlighted lighted|unlike like
+unlikelihood likelihood|unlikeliness likeliness|unlikely likely|unlikeness likeness
+unlimited limited|unlined lined|unlisted listed|unlivable livable|unliveried liveried
+unloaded loaded|unloading loading|unlock lock|unloved loved|unloving loving|unlubricated lubricated
+unluckily luckily|unlucky lucky|unmade made|unmake make|unmalicious malicious
+unmalleability malleability|unmalted malted|unmanageable manageable|unmanageably manageably
+unmanfully manfully|unmanly manly|unmanned manned|unmarked marked|unmarried married|unmask mask
+unmated mated|unmelodious melodious|unmelodiously melodiously|unmelted melted|unmemorably memorably
+unmerited merited|unmilitary military|unmindful mindful|unmindfully mindfully
+unmindfulness mindfulness|unmined mined|unmitigated mitigated|unmodifiable modifiable
+unmodified modified|unmodulated modulated|unmotivated motivated|unmotorized motorized|unmoved moved
+unmoving moving|unmown mown|unmusical musical|unmusically musically|unmuzzle muzzle
+unmyelinated myelinated|unnatural natural|unnaturally naturally|unnaturalness naturalness
+unnecessarily necessarily|unnecessary necessary|unneighborliness neighborliness|unneurotic neurotic
+unnoticeable noticeable|unnoticed noticed|unobligated obligated|unobstructed obstructed
+unobtrusively obtrusively|unobtrusiveness obtrusiveness|unobvious obvious|unoccupied occupied
+unoffending offending|unofficial official|unofficially officially|unoiled oiled
+unopposable opposable|unopposed opposed|unorganized organized|unoriented oriented
+unoriginal original|unoriginality originality|unorthodox orthodox|unorthodoxy orthodoxy
+unostentatious ostentatious|unowned owned|unpack pack|unpackaged packaged|unpaid paid
+unpaintable paintable|unpainted painted|unpalatability palatability|unpalatable palatable
+unpalatably palatably|unpardonable pardonable|unpardonably pardonably|unparented parented
+unpatriotic patriotic|unpatriotically patriotically|unpatronized patronized|unpaved paved
+unpeaceful peaceful|unperceptive perceptive|unperceptiveness perceptiveness|unpermissive permissive
+unpermissiveness permissiveness|unperplexed perplexed|unpersuasiveness persuasiveness|unpin pin
+unplanned planned|unplanted planted|unplayable playable|unplayful playful|unpleasant pleasant
+unpleasantly pleasantly|unpleasantness pleasantness|unpleasingness pleasingness|unplowed plowed
+unpointedness pointedness|unpolished polished|unpopular popular|unpopularity popularity
+unportable portable|unposed posed|unpotted potted|unpowered powered|unprecedented precedented
+unprecedentedly precedentedly|unpredictability predictability|unpredictable predictable
+unprejudiced prejudiced|unpremeditated premeditated|unprepared prepared|unpresidential presidential
+unpretentious pretentious|unpretentiously pretentiously|unpretentiousness pretentiousness
+unpreventable preventable|unpriestly priestly|unprincipled principled|unprintable printable
+unprocessed processed|unproductive productive|unproductively productively
+unproductiveness productiveness|unprofessional professional|unprofitability profitability
+unprofitable profitable|unprofitableness profitableness|unprofitably profitably
+unpronounceable pronounceable|unprophetic prophetic|unpropitious propitious
+unpropitiously propitiously|unpropitiousness propitiousness|unprotected protected
+unprotective protective|unproved proved|unprovocative provocative|unpublishable publishable
+unpublished published|unpunctual punctual|unpunished punished|unqualified qualified
+unquestionable questionable|unquiet quiet|unquietly quietly|unquotable quotable|unravel ravel
+unreactive reactive|unready ready|unreal real|unrealistic realistic|unrealistically realistically
+unreality reality|unreasonable reasonable|unreasonably reasonably|unreassuring reassuring
+unreceptive receptive|unrecognizably recognizably|unreconstructed reconstructed
+unrecoverable recoverable|unrefined refined|unreflected reflected|unregenerate regenerate
+unregistered registered|unregretful regretful|unregulated regulated|unrelated related
+unrelatedness relatedness|unreliability reliability|unreliable reliable|unreliableness reliableness
+unreliably reliably|unremarkably remarkably|unrenewable renewable|unrentable rentable
+unrepeatable repeatable|unrepentant repentant|unrepentantly repentantly|unreportable reportable
+unreported reported|unreproducible reproducible|unrequested requested|unresentful resentful
+unreserved reserved|unrespectability respectability|unrespectable respectable
+unresponsive responsive|unresponsiveness responsiveness|unrestrained restrained
+unrestraint restraint|unrestricted restricted|unrestrictive restrictive|unretentive retentive
+unreverberant reverberant|unrevived revived|unrewarding rewarding|unrhetorical rhetorical
+unrhymed rhymed|unrhythmical rhythmical|unrifled rifled|unrigged rigged|unrighteous righteous
+unrighteously righteously|unrighteousness righteousness|unromantically romantically|unsaddle saddle
+unsaddled saddled|unsalable salable|unsanitariness sanitariness|unsanitary sanitary
+unsaponified saponified|unsarcastic sarcastic|unsatisfactorily satisfactorily
+unsatisfactoriness satisfactoriness|unsatisfactory satisfactory|unsaturated saturated
+unsavory savory|unscalable scalable|unscheduled scheduled|unscholarly scholarly
+unscientific scientific|unscramble scramble|unscrew screw|unscripted scripted
+unscrupulous scrupulous|unscrupulousness scrupulousness|unseal seal|unsealed sealed
+unseamanlike seamanlike|unseasonable seasonable|unseasonableness seasonableness
+unseasonably seasonably|unseasoned seasoned|unseaworthy seaworthy|unseductive seductive
+unseeded seeded|unseemliness seemliness|unselected selected|unselfish selfish|unselfishly selfishly
+unselfishness selfishness|unsensational sensational|unsent sent|unsentimentally sentimentally
+unserviceable serviceable|unservile servile|unsettled settled|unsexy sexy|unshaded shaded
+unshapely shapely|unshared shared|unshaven shaven|unsheared sheared|unsheathe sheathe
+unsheathed sheathed|unshelled shelled|unshockable shockable|unshod shod|unshrinkable shrinkable
+unshuttered shuttered|unsigned signed|unsilenced silenced|unsinkable sinkable|unsized sized
+unskilled skilled|unskillfulness skillfulness|unsmilingly smilingly|unsnarl snarl
+unsociability sociability|unsociable sociable|unsociably sociably|unsocial social|unsold sold
+unsolvability solvability|unsolved solved|unsound sound|unsoundness soundness|unsoured soured
+unspaced spaced|unspecialized specialized|unspecified specified|unspell spell
+unsportingly sportingly|unstable stable|unstableness stableness|unstaged staged|unstained stained
+unstaple staple|unstatesmanlike statesmanlike|unsteadily steadily|unsteadiness steadiness
+unsteady steady|unstimulating stimulating|unstoppable stoppable|unstrain strain|unstrap strap
+unstratified stratified|unstressed stressed|unstring string|unstructured structured|unstuck stuck
+unstudied studied|unstuff stuff|unsuccessful successful|unsuccessfully successfully
+unsuitability suitability|unsuitableness suitableness|unsuitably suitably|unsupervised supervised
+unsupported supported|unsupportive supportive|unsure sure|unsurprised surprised
+unsurprising surprising|unsusceptibility susceptibility|unsusceptible susceptible
+unsuspected suspected|unswept swept|unsworn sworn|unsympathetic sympathetic
+unsympathetically sympathetically|unsystematic systematic|unsystematically systematically
+untalented talented|untangled tangled|untanned tanned|untapped tapped|untempered tempered
+untheatrical theatrical|unthematic thematic|unthinkable thinkable|unthoughtfulness thoughtfulness
+untidiness tidiness|untidy tidy|untie tie|untied tied|untimbered timbered|untimeliness timeliness
+untipped tipped|untouched touched|untraceable traceable|untrained trained
+untranslatable translatable|untraveled traveled|untreated treated|untrimmed trimmed
+untroubled troubled|untrustiness trustiness|untrustworthiness trustworthiness
+untrustworthy trustworthy|untruthful truthful|untruthfully truthfully|untruthfulness truthfulness
+untucked tucked|untune tune|unturned turned|untwine twine|untwist twist|ununderstood understood
+unusual usual|unusualness usualness|unvaried varied|unvariedness variedness|unveil veil
+unveiled veiled|unventilated ventilated|unvoiced voiced|unwanted wanted|unwarily warily
+unwariness wariness|unwary wary|unwaxed waxed|unweaned weaned|unwearable wearable|unweave weave
+unwebbed webbed|unwelcome welcome|unwellness wellness|unwholesome wholesome
+unwholesomeness wholesomeness|unwieldy wieldy|unwilling willing|unwillingly willingly
+unwillingness willingness|unwind wind|unwire wire|unwitting witting|unwittingly wittingly
+unwomanly womanly|unwooded wooded|unworldly worldly|unworthiness worthiness|unworthy worthy
+unwoven woven|unwrap wrap|unwrapped wrapped|unwrinkled wrinkled|unwritten written|unyoke yoke
+upgrade downgrade|upland lowland|upload download|upmarket downmarket|uppercase lowercase
+upriver downriver|upstage downstage|upstairs downstairs|upstream downstream|uptick downtick
+uptime downtime|uptown downtown|upward downward|upwardly downwardly|upwards downwards
+upwind downwind|urban rural|urbanity rusticity|used misused|useful useless|usefully uselessly
+usefulness uselessness|useless useful|uselessly usefully|uselessness usefulness|usual unusual
+usualness unusualness|utility inutility|utopia dystopia|utopian dystopian|vagile sessile
+valgus varus|valid invalid|validate invalidate|valuable worthless|variability invariability
+variable invariable|variableness invariableness|varied unvaried|variedness unvariedness
+varietal generic|varus valgus|vascular avascular|veer back|veil unveil|veiled unveiled
+ventilated unventilated|ventral dorsal|veracity mendacity|verbal numerical|verboseness terseness
+vernal autumnal summery wintry|verso recto|vertebrate invertebrate|vertical horizontal inclined
+victory defeat|violable inviolable|violent nonviolent|violently nonviolently|virtuous wicked
+virulent avirulent|visibility invisibility|visible invisible|visibly invisibly|vitalize devitalize
+viviparous oviparous ovoviviparous|vocal instrumental|vocalic consonantal|voice devoice
+voiced unvoiced|volatile nonvolatile|voluble taciturn|voluntarily involuntarily
+voluntary involuntary|volunteer draftee|vowel consonant|vulnerability invulnerability
+vulnerable invulnerable|wake sleep|wakefulness sleepiness|waking sleeping|walk ride|wane wax
+waning waxing|wanted unwanted|war peace|warily unwarily|wariness unwariness|warm cool
+warmhearted coldhearted|wary unwary|washable nonwashable|waste conserve|wasteful thrifty|wax wane
+waxed unwaxed|waxing waning|weak strong|weaken strengthen|weakening strengthening|weakly strongly
+weakness strength|wealth poverty|weaned unweaned|wearable unwearable|weave unweave|webbed unwebbed
+weedless weedy|weedy weedless|weightless weighty|weighty weightless|welcome unwelcome
+well badly ill|wellness illness unwellness|west east|westerly easterly|western eastern|wet dry
+wetness dryness|wheeled wheelless|wheelless wheeled|whisper shout|white black|whiten blacken
+whole fractional half|wholesale retail|wholesome unwholesome|wholesomeness unwholesomeness
+wholly partly|wicked virtuous|wide narrow|widen narrow|wideness narrowness|widening narrowing
+wieldy unwieldy|wife husband|wifely husbandly|wigged wigless|wigless wigged|wild tame
+wildness tameness|willing unwilling|willingly unwillingly|willingness unwillingness|win lose
+wind unwind|windward leeward|winged wingless|wingless winged|winner loser|winnings losings
+winterize summerize|wintry autumnal summery vernal|wire unwire|wired wireless|wireless wired
+wisdom folly|wise foolish|wisely foolishly|wish begrudge|withdraw deposit|withholder granter
+witting unwitting|wittingly unwittingly|woman man|womanly unwomanly|won lost|wooded unwooded
+woody nonwoody|work idle|worker nonworker|worldliness otherworldliness|worldly unworldly|worn new
+worry reassure|worse better|worsen better|worsening bettering|worst best|worth worthlessness
+worthiness unworthiness|worthless valuable|worthlessness worth|worthy unworthy|woven unwoven
+wrap unwrap|wrapped unwrapped|wrinkled unwrinkled|written spoken unwritten|wrong right
+wrongfulness rightfulness|wrongly right|wrongness rightness|xenogeneic allogeneic
+xeric hydric mesic|yang yin|yea nay|yield stand|yin yang|yoke unyoke|young aged old
+youngness oldness|zenith nadir|zonal azonal|zygodactyl heterodactyl|zygomorphic actinomorphic
+`;

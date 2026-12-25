@@ -1,0 +1,239 @@
+{
+  "generated_at": "2026-12-25T20:03:14.161Z",
+  "detectors": {
+    "recorded:crossplag": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 58,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 44,
+          "n": 62
+        },
+        "fpr/academic": {
+          "hits": 5,
+          "n": 145
+        },
+        "fnr/academic": {
+          "hits": 224,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 11,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 47,
+          "n": 91
+        },
+        "fpr/l1/UNKNOWN": {
+          "hits": 5,
+          "n": 145
+        }
+      }
+    },
+    "recorded:gptzero": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 47,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 27,
+          "n": 62
+        },
+        "fpr/academic": {
+          "hits": 1,
+          "n": 139
+        },
+        "fnr/academic": {
+          "hits": 269,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 0,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 47,
+          "n": 91
+        },
+        "fpr/l1/UNKNOWN": {
+          "hits": 1,
+          "n": 139
+        }
+      }
+    },
+    "recorded:hfopenai": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 61,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 44,
+          "n": 62
+        },
+        "fpr/academic": {
+          "hits": 2,
+          "n": 145
+        },
+        "fnr/academic": {
+          "hits": 216,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 8,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 53,
+          "n": 91
+        },
+        "fpr/l1/UNKNOWN": {
+          "hits": 2,
+          "n": 145
+        }
+      }
+    },
+    "recorded:originalityai": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 70,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 49,
+          "n": 62
+        },
+        "fpr/academic": {
+          "hits": 11,
+          "n": 145
+        },
+        "fnr/academic": {
+          "hits": 165,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 1,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 69,
+          "n": 91
+        },
+        "fpr/l1/UNKNOWN": {
+          "hits": 11,
+          "n": 145
+        }
+      }
+    },
+    "recorded:quil": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 76,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 44,
+          "n": 62
+        },
+        "fnr/academic": {
+          "hits": 172,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 8,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 68,
+          "n": 91
+        }
+      }
+    },
+    "recorded:sapling": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 66,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 39,
+          "n": 62
+        },
+        "fnr/academic": {
+          "hits": 166,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 4,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 62,
+          "n": 91
+        }
+      }
+    },
+    "recorded:zerogpt": {
+      "status": "UNVERIFIED",
+      "cells": {
+        "fpr/essay": {
+          "hits": 44,
+          "n": 179
+        },
+        "fnr/essay": {
+          "hits": 28,
+          "n": 62
+        },
+        "fpr/academic": {
+          "hits": 0,
+          "n": 145
+        },
+        "fnr/academic": {
+          "hits": 243,
+          "n": 290
+        },
+        "fpr/l1/native": {
+          "hits": 0,
+          "n": 88
+        },
+        "fpr/l1/non_native": {
+          "hits": 44,
+          "n": 91
+        },
+        "fpr/l1/UNKNOWN": {
+          "hits": 0,
+          "n": 145
+        }
+      }
+    }
+  },
+  "engine": {
+    "gate_catch": {
+      "opposite": 0.9485714285714286,
+      "negation": 1,
+      "opposite, pairs written without looking at the gate": 0.18699186991869918,
+      "roles": 1,
+      "name": 0.923728813559322,
+      "number": 1,
+      "hedge": 0.9090909090909091
+    },
+    "gate_catch_rate": 0.9650872817955112,
+    "gate_false_reject_rate": 0.012244897959183673,
+    "voice_auc": 0.810989010989011,
+    "flags_by_l1": {
+      "native": 0.6007990627534621,
+      "non_native": 0.20491803278688525,
+      "UNKNOWN": 1.1817469922403359
+    }
+  }
+}

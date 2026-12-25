@@ -1,0 +1,12 @@
+body { width: 22rem; margin: 0; font: 13px/1.45 system-ui, sans-serif; color: #1b2126; background: #fff; }
+header, section { padding: .75rem 1rem; border-bottom: 1px solid #d9dee3; }
+section:last-of-type { border: 0; }
+header, .row { display: flex; gap: .5rem; align-items: center; justify-content: space-between; }
+button { font: inherit; padding: .3rem .6rem; border: 1px solid #b9c1c9; border-radius: 4px; background: #fff; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 2px solid #1f5f8b; outline-offset: 1px; }
+input[type="password"] { flex: 1; min-width: 0; font: inherit; padding: .3rem .5rem; border: 1px solid #b9c1c9; border-radius: 4px; }
+article { padding: .5rem 0; border-bottom: 1px solid #eef1f4; }
+article:last-child { border: 0; }
+article b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+p { margin: .25rem 0; color: #5b6670; }
+.bad { color: #a3261d; }

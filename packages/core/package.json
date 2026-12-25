@@ -1,0 +1,17 @@
+{
+  "name": "@draftwake/core",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./record": "./src/record/index.ts" },
+  "dependencies": {
+    "@energetic-ai/core": "^0.2.0",
+    "@energetic-ai/embeddings": "^0.2.0",
+    "@energetic-ai/model-embeddings-en": "^0.2.0",
+    "@noble/hashes": "^2.5.1",
+    "harper.js": "^3.2.0",
+    "mammoth": "^1.13.1",
+    "wink-eng-lite-web-model": "^1.8.1",
+    "wink-nlp": "^2.4.0"
+  }
+}

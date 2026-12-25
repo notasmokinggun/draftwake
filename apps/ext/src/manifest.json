@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Draftwake recorder",
+  "version": "2.0.0",
+  "description": "Keeps a record of how you write in Google Docs and Word. The record stays on your computer.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": [
+    "https://docs.google.com/*",
+    "https://*.googleusercontent.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://docs.google.com/document/*"], "js": ["docs.js"], "run_at": "document_idle" },
+    { "matches": ["https://*.officeapps.live.com/*"], "js": ["word.js"], "run_at": "document_idle", "all_frames": true }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Draftwake recorder" },
+  "icons": { "128": "icon128.png" }
+}

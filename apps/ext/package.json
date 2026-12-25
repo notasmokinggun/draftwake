@@ -1,0 +1,12 @@
+{
+  "name": "@draftwake/ext",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@draftwake/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@draftwake/web": "workspace:*"
+  }
+}

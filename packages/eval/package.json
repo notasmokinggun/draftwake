@@ -1,0 +1,8 @@
+{
+  "name": "@draftwake/eval",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@draftwake/adapters": "workspace:*", "@draftwake/core": "workspace:*" }
+}

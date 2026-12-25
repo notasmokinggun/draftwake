@@ -1,0 +1,13 @@
+{
+  "name": "@draftwake/cli",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "bin": { "draftwake": "./bin/draftwake.mjs" },
+  "dependencies": {
+    "@draftwake/adapters": "workspace:*",
+    "@draftwake/core": "workspace:*",
+    "@draftwake/eval": "workspace:*",
+    "@draftwake/web": "workspace:*"
+  }
+}
